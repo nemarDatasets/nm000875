@@ -1,0 +1,49 @@
+{
+  "TaskName": "hri",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 36,
+  "NIRSSourceOptodeCount": 18,
+  "NIRSDetectorOptodeCount": 18,
+  "RecordingDuration": 1044.2,
+  "RecordingType": "continuous",
+  "Manufacturer": "fNIR Devices",
+  "ManufacturersModelName": "2000S Imager",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        730.0,
+        850.0
+      ],
+      "Confidence": "stated",
+      "Source": "release README.txt (zip Dataset-Multimodal-HRI/README.txt) and Zenodo record 20942415 description, item 1b",
+      "Quote": "Every three columns after the first column represent the light intensity values for one optode in the order of 730nm light, Ambient light, and 850nm light (for Optode 1, it's columns 2-4, for Optode 2, it's columns 5-7...)"
+    },
+    "sampling_frequency": {
+      "Value": 10.0,
+      "Confidence": "derived-from-data",
+      "Source": "all 105 .nir files (goal300 inspection Job g3c-w4-insp3): median step of the release time column 0.100 s; last column = sample counter rising by 100 per row",
+      "Quote": "median time step 0.1 s in 105/105 files; counter step 100 in all rows except 99/101 alternation (3 participants) and one step of 300 in each of the two M134 files",
+      "Note": "the release does not state the rate; the time vector is rebuilt from the counter at 10 Hz and the release time column is kept as SNIRF aux source_time; where the counter skips samples (M134, 2 samples per file) the rows are NaN"
+    },
+    "device": {
+      "Value": "fNIR Devices fNIR Imager Model 2000S, recorded with COBI Studio Modern",
+      "Confidence": "stated",
+      "Source": "every .nir/.oxy header and session .log of the release; README.txt item 1b",
+      "Quote": "Data Source: Device 1, Model 2000S Imager, Port 1, HD, 18 optodes / COBI Studio Modern Light Data File 1.0.7159.18824 / 'recorded by COBI Studio Modern v1.2 (Ayaz et al., 2011)'",
+      "Note": "the files name the model (2000S Imager) and the software (COBI Studio Modern, versions 1.0.7159, 1.1.7375, 1.2.7654); the maker fNIR Devices LLC is the vendor of COBI Studio and the fNIR Imager series (Ayaz et al. 2011, doi:10.3791/3443, cited by the README)"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) at 730 and 850 nm per optode; ambient light per optode kept as SNIRF aux",
+      "Confidence": "stated",
+      "Source": "release README.txt item 1b",
+      "Quote": ".nir file contains the raw light intensity data that were recorded by COBI Studio Modern v1.2",
+      "Note": "unit of the intensities not stated (detector counts); maximum 4321 over the 105 files, no zero values"
+    },
+    "layout": {
+      "Value": "18 optodes per recording; optode k -> S<k>_D<k>; probe geometry not in the release",
+      "Confidence": "stated",
+      "Source": ".nir header (105 files) and the release spreadsheets (Fig5ModeratedMediation.xlsx columns, README item 4)",
+      "Quote": "Model 2000S Imager, Port 1, HD, 18 optodes / LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4. LMPFC ... Optodes 5-8. RMPFC ... Optodes 9-12. RDLPFC ... Optodes 13-16."
+    }
+  }
+}
