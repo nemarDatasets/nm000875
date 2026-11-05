@@ -1,0 +1,18 @@
+{
+ "id": "zenodo_20942414",
+ "cid": "zenodo:20942414",
+ "decision": "convert",
+ "reason": "goal300 new",
+ "family": "cobi_nir",
+ "fam_order": "1",
+ "hours": "",
+ "participants": "49",
+ "format": "cobi_nir",
+ "device": "fNIR Devices Model 2000S Imager (COBI Studio Modern)",
+ "licence": "CC-BY-4.0",
+ "size_gb": "",
+ "n_files": "",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/zenodo_20942414",
+ "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction"
+}

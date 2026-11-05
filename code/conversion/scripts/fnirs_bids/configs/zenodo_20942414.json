@@ -1,0 +1,41 @@
+{
+ "reader": "cobi_nir",
+ "list_archive_members": [
+  "Dataset-Multimodal-HRI.zip"
+ ],
+ "include_regex": "!Dataset-Multimodal-HRI/fNIRS/M\\d{3}/Part [123](?: \\+ Part 2)?/[^/]+_Dev1_P1_Sub[^/]*\\.nir$",
+ "group": {
+  "key_regex": "(?P<key>.*)_Dev1_P1_Sub[^/]*\\.nir$",
+  "add_files": [
+   [
+    "_Dev1_P1_Sub[^/]*\\.nir$",
+    "_Mark1.mrk"
+   ],
+   [
+    "_Dev1_P1_Sub[^/]*\\.nir$",
+    "_Mark2.mrk"
+   ]
+  ]
+ },
+ "subject_regex": "^Dataset-Multimodal-HRI/fNIRS/(M\\d{3})/",
+ "session_regex": "^Dataset-Multimodal-HRI/fNIRS/M\\d{3}/(Part) (\\d)(?: \\+ Part (\\d))?/",
+ "lowercase_entities": [
+  "session"
+ ],
+ "task": "hri",
+ "paper_doi": "10.1126/scirobotics.aec1762",
+ "name": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
+ "subjects_expected": 49,
+ "subjects_evidence": "release README: 'All raw light intensity data for 50 participants (M100-M149) ... Only participant M101 had technical issues that prevented recording and was excluded'; the zip holds 49 participant folders fNIRS/M100, M102-M149 with 105 recording folders (2 per participant, 3 for M113, M117, M137, M139, M143, M144, M149), each with one .nir light file, one .oxy, _Mark1.mrk, _Mark2.mrk and .log (zip member list).",
+ "participants_note": [
+  "One BIDS subject per participant folder of the release (fNIRS/M<nnn>); the M codes are the study codes used in the release spreadsheets.",
+  "Sessions are the recording folders of the release: ses-part12 = 'Part 1 + Part 2' (parts 1 and 2 recorded together, interaction with the Congruent robot), ses-part1 / ses-part2 = the same two parts recorded separately (M113, M117, M137, M139, M143, M144, M149), ses-part3 = 'Part 3' (interaction with the Erroneous robot). README: 'Parts 1 and 2 were recorded during interaction with the Congruent robot, while Part 3 was recorded during interaction with the Erroneous robot.'"
+ ],
+ "events_note": "Events are the COBI Studio marker files of each recording: trial_type Mark2_<value> = network markers 'sent from the robot control panel to the data collection computer', Mark1_<value> = 'supplementary manual keypress logs from the keyboard' (README); onsets are the marker times (same time origin as the light data), durations are not stated (n/a). The README defines only the decision-making block codes of Mark2: 77/80 start/end of the Island Survival task and 86/48 start/end of the Save the Art task (Animate robot); 109/112 and 118/50 the same tasks (Stationary robot). Other Mark2 codes (robot dialogue steps) are not defined in the release. trial_type baseline = the device baseline period recorded by COBI Studio at the start of each recording (-2 Baseline Started to -4 Baseline end).",
+ "not_converted_note": "Converted: the raw light-intensity .nir file of each of the 105 recordings, with its _Mark1/_Mark2 marker files. Not converted: the .oxy files (HbO/HbR computed by COBI Studio from the same light data with the modified Beer-Lambert law and a global baseline; derived), the .log session logs (free-text notes, not copied), the channel mask file of one M113 recording (a preprocessing choice), the fNIRSoft .fss preprocessing scripts, the behavioral, oxytocin, questionnaire, mediation, validation-study, sensitivity and power-analysis spreadsheets and scripts (no fNIRS time series; the validation study has only block-averaged HbO in a spreadsheet).",
+ "known_gaps": [
+  "probe geometry (source and detector positions of the 18 optodes) is not in the release: each optode is written as S<k>_D<k>; the release spreadsheets name optodes 1-16 by region (left dorsolateral PFC = optodes 1-4, left medial = 5-8, right medial = 9-12, right dorsolateral = 13-16); optodes 17-18 are not described",
+  "participant demographics are not in the release files converted here"
+ ],
+ "layout_note": "The .nir files hold 18 optodes (header 'Model 2000S Imager, Port 1, HD, 18 optodes'), each with a 730 nm, an ambient and an 850 nm light column; the probe geometry is not in the release, so source/detector indices are the optode numbers (S<k>_D<k>)"
+}

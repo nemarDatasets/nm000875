@@ -1,0 +1,85 @@
+{
+ "cid": "zenodo:20942414",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/zenodo_20942414",
+ "time": "2026-11-05T20:53:55Z",
+ "recordings": [
+  {
+   "format": "generic:xlsx",
+   "path": "Dataset-Multimodal-HRI.zip!Dataset-Multimodal-HRI/Fig5ModeratedMediation.xlsx",
+   "size": 313873,
+   "n_samples": 840,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 36,
+   "duration_s": null,
+   "why": "sheet Sheet1: 840 rows x 36 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Dataset-Multimodal-HRI.zip!Dataset-Multimodal-HRI/ObservedPowerAnalysis/fNIRS.xlsx",
+   "size": 91163,
+   "n_samples": 1029,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 7,
+   "duration_s": null,
+   "why": "sheet Sheet1: 1029 rows x 7 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Dataset-Multimodal-HRI.zip!Dataset-Multimodal-HRI/ObservedPowerAnalysis/ValidationStudyfNIRS.xlsx",
+   "size": 82650,
+   "n_samples": 878,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 7,
+   "duration_s": null,
+   "why": "sheet Sheet1: 878 rows x 7 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Dataset-Multimodal-HRI.zip!Dataset-Multimodal-HRI/ValidationStudy/ValidationStudyOxytocin.xlsx",
+   "size": 46512,
+   "n_samples": 576,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 10,
+   "duration_s": null,
+   "why": "sheet Sheet1: 576 rows x 10 cols, fs=None (), dur=Nones, tokens=[]"
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "mrk": 210,
+  "log": 105,
+  "nir": 105,
+  "oxy": 105,
+  "xlsx": 19,
+  "r": 6,
+  "sav": 2,
+  "sps": 2,
+  "fss": 2,
+  "tsv": 1,
+  "mat": 1,
+  "txt": 1,
+  "": 1
+ },
+ "n_files": 3,
+ "bytes": 323511093,
+ "n_entries": 560,
+ "bids_dirs": [],
+ "kind_counts": {
+  "generic": 21,
+  "readme": 1
+ },
+ "generic_derivative_skipped": 0,
+ "generic_candidates": 14,
+ "state": "measured",
+ "seconds": 7.5,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "zenodo_20942414",
+ "qc_version": "qc-1",
+ "n_recordings": 105,
+ "n_read": 105,
+ "channels_per_recording": {
+  "36": 105
+ },
+ "n_subjects": 49,
+ "recordings_per_subject": {
+  "2": 42,
+  "3": 7
+ },
+ "channels_per_subject_max": {
+  "36": 49
+ },
+ "sources_used": {
+  "18": 105
+ },
+ "detectors_used": {
+  "18": 105
+ },
+ "sd_pairs": {
+  "18": 105
+ },
+ "wavelengths": {
+  "730,850": 105
+ },
+ "channel_types_total": {
+  "raw": 3780
+ },
+ "channel_type_sets": {
+  "raw:36": 105
+ },
+ "short_pairs": {
+  "0": 105
+ },
+ "short_how": {
+  "3D distance < 15 mm": 105
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-M120/ses-part12/nirs/sub-M120_ses-part12_task-hri_nirs.snirf",
+   "subject": "M120",
+   "why": [
+    "low SCI (z=-4.4)"
+   ]
+  },
+  {
+   "file": "sub-M120/ses-part3/nirs/sub-M120_ses-part3_task-hri_nirs.snirf",
+   "subject": "M120",
+   "why": [
+    "low SCI (z=-6.36)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 2,
+ "outlier_subjects": [
+  {
+   "subject": "M120",
+   "z_sci": -5.33,
+   "z_cardiac": -0.85
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 3780,
+  "pct_channels_flat_gt50": 1.905,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.026,
+  "sci_median_of_recordings": 0.9563,
+  "cardiac_frac_median_of_recordings": 0.090456,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

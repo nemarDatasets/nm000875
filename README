@@ -70,3 +70,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - probe geometry (source and detector positions of the 18 optodes) is not in the release: each optode is written as S<k>_D<k>; the release spreadsheets name optodes 1-16 by region (left dorsolateral PFC = optodes 1-4, left medial = 5-8, right medial = 9-12, right dorsolateral = 13-16); optodes 17-18 are not described.
 - participant demographics are not in the release files converted here.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_20942414/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
