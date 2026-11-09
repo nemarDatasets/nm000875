@@ -1,0 +1,162 @@
+{
+ "nm": "nm000875",
+ "written_utc": "2026-11-08T16:56:32Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000875",
+  "branch": "main",
+  "sha": "7171e4b6f2e701f13f59127fa7a7446ed23200d5",
+  "commit_date": "2026-11-05T21:24:35+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 3 files), code/ (conversion code 4da815b976, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:31:07Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.5281/zenodo.20942415",
+  "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415",
+  "indexed_text": "text/nm000875__9.txt",
+  "kind": "repository-record",
+  "first_author": "Topoglu, Yigit",
+  "year": 2026,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode; http://rightsstatements.org/vocab/InC/1.0/",
+  "plain_text": "text/nm000875.txt",
+  "meta": "text/nm000875.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Zenodo record 10.5281/zenodo.20942415 (raw fNIRS, oxytocin, behaviour, questionnaires of the multimodal HRI study); the Science Robotics paper (10.1126/scirobotics.aec1762) is closed access, no text",
+    "deposit": "ReferencesAndLinks the Zenodo DOI/URL and https://doi.org/10.1126/scirobotics.aec1762",
+    "quote": "This dataset contains all the raw data of fNIRS, salivary oxytocin levels, behavioral measures and self-reported questionnaire responses collected for the multimodal HRI study.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.20942415; record > description (Abstract), paragraph 5 of text/nm000875__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "50 participants with raw fNIRS (one with technical issues); 24 in a validation study",
+    "deposit": "49 sub-* folders, 105 sessions",
+    "quote": "All raw light intensity data for 50 participants",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.20942415; record > description (Abstract), paragraph 7 of text/nm000875__9.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "face-to-face decision-making with a humanoid robot (Island Survival, Save the Art)",
+    "deposit": "TaskName hri"
+   },
+   {
+    "what": "device",
+    "paper": "raw light intensity at 730/850 nm + ambient per optode (fNIR Devices / COBI)",
+    "deposit": "fNIR Devices 2000S Imager; 18 optodes; 730/850; 10 Hz",
+    "quote": "in the order of 730nm light, Ambient light, and 850nm light",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.20942415; record > description (Abstract), paragraph 9 of text/nm000875__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Topoglu Y., ..., Ayaz H.",
+    "deposit": "same nine authors"
+   },
+   {
+    "what": "dates",
+    "paper": "2026",
+    "deposit": "Name '(Topoglu et al. 2026)'"
+   }
+  ],
+  "note": "facts from the Zenodo description only"
+ },
+ "fields": [
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     730,
+     850
+    ],
+    "file": "sub-M100/ses-part12/nirs/sub-M100_ses-part12_task-hri_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     730,
+     850
+    ],
+    "quote": "in the order of 730nm light, Ambient light, and 850nm light",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.20942415; record > description (Abstract), paragraph 9 of text/nm000875__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 18,
+    "file": "sub-M100/ses-part12/nirs/sub-M100_ses-part12_task-hri_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 16,
+    "quote": "Optode1-16: Average HbO concentration changes for the specified task block for each optode.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.20942415; record > description (Abstract), paragraph 30 of text/nm000875__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "16 'optodes' (fNIR Devices channel naming) in the averaged spreadsheets; the raw files hold 18"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "left dorsolateral PFC",
+     "left medial PFC",
+     "right medial PFC",
+     "right dorsolateral PFC"
+    ],
+    "quote": "LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4.LMPFC: Left medial PFC activity",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.20942415; record > description (Abstract), paragraph 19 of text/nm000875__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 49,
+    "file": "sub-* folders (49); participants.tsv rows 49"
+   },
+   "paper": {
+    "value": 50,
+    "quote": "All raw light intensity data for 50 participants",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.20942415; record > description (Abstract), paragraph 7 of text/nm000875__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "main study; the release notes technical issues for one participant (deposit 49)"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

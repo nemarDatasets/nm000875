@@ -1,0 +1,96 @@
+# Plain text of the repository record: Topoglu, Yigit (first author) (2026). Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction. https://doi.org/10.5281/zenodo.20942415
+# Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.20942415 (version n/a), retrieved 2026-11-08T15:32:21Z; source sha256 8d9fc5a19fb882d97a563e73e2a7e9c61cdf4c20abc78a222f002755de4a3017.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction
+
+Creators: Topoglu, Yigit; Krueger, Frank; Joshi, Shawn; Rothstein, Nina; Franke, Adrian A.; Li, Xingnan; Gratch, Jonathan; de Visser, Ewart J.; Ayaz, Hasan
+
+Publisher: Zenodo; publication year 2026; DOI 10.5281/zenodo.20942415; version None
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
+
+Rights: Copyright (C) 2026 http://rightsstatements.org/vocab/InC/1.0/
+
+## record > description (Abstract)
+
+This dataset contains all the raw data of fNIRS, salivary oxytocin levels, behavioral measures and self-reported questionnaire responses collected for the multimodal HRI study.
+
+This dataset contains the following files:
+
+1)fNIRS data folderAll raw light intensity data for 50 participants (M100-M149) are included in the fNIRS folder with a separate subfolder for each participant. Each participant folder has two sub-folders: experiment parts 1 and 2 recorded together in one folder, and part 3 in the second folder. Only participants M113, M117, M137, M139, M143, M144, and M149 have three folders, one folder for each experiment part. Only participant M101 had technical issues that prevented recording and was excluded. Parts 1 and 2 were recorded during interaction with the Congruent robot, while Part 3 was recorded during interaction with the Erroneous robot. Each sub-folder (one recording session) has five files with the same file-names and different file-extensions indicating the different content from the same session:
+
+1a).log file contains meta-data and supplementary notes from the recording session.
+
+1b).nir file contains the raw light intensity data that were recorded by COBI Studio Modern v1.2 (Ayaz et al., 2011). This file is a tab-separated text format and can be opened with any text editor (including Excel, Matlab, etc.) The header contains date/time and additional information, followed by the data matrix of rows and columns. Each row is another sample with the first column showing the relative time in seconds with respect to the recording start time (origin) as listed in the header. Every three columns after the first column represent the light intensity values for one optode in the order of 730nm light, Ambient light, and 850nm light (for Optode 1, it's columns 2-4, for Optode 2, it's columns 5-7…).
+
+1c)*.oxy file contains the raw hemoglobin concentration data calculated by modified Beer-Lambert law (MBLL) from the nir file using the global baseline. Same as the nir file, this is a tab-separated text-formatted file and can be opened with any text editor (including Excel, Matlab, etc) The header contains date/time and additional information, followed by the data matrix of rows and columns. Each row is another sample with the first column showing the relative time in seconds with respect to the recording start time (origin) as listed in the header. Every two columns after the first column represent the hemoglobin concentration changes for one optode in the order of deoxygenated-hemoglobin and oxygenated-hemoglobin values (for Optode 1, it's columns 2-3, for Optode 2, it's columns 4-5…).
+
+1d and 1e) *_Mark1.mrk and *_Mark2.mrk files contain the marker (event time synchronization) information. The marker files are also tab-separated text format and contain the markers for the beginning and end of task condition epochs. Marker2 file contains automated markers sent from the robot control panel to the data collection computer, whereas Mark1 files contain supplementary manual keypress logs from the keyboard.
+
+In the Mark2.mrk file, the markers that signify the start and end times of the decision-making blocks are as follows:77 and 80: start and end (respectively) of the Island Survival Task (for participants who interacted with the Animate robot)86 and 48: start and end (respectively)of Save the Art Task (for participants who interacted with the Animate robot)109 and 112: start and end (respectively) of Island Survival Task (for participants that interacted with the Stationary robot)118 and 50: start and end (respectively) of Save the Art Task (for participants who interacted with the Stationary robot)
+
+The folder includes fnirSoft scripts (usable in v4.11 (Ayaz, 2010)) that apply the preprocessing to raw fNIRS data for the subjects with two recordings (fNIRS script for 2 PART SUBJECTS.fss) and 3 recordings (fNIRS script for 3 PART SUBJECTS.fss)
+
+2)BehavioralData.xlsxThis spreadsheet contains all participants' behavioral data (time of talking and eye contact) and robot performance measures (compliance and influence) recorded during decision-making tasks for 50 participants (M110-M149). For behavioral measures, 4 participants were excluded due to poor video quality.
+
+Task conditions and assigned index values for us in this file are listed below:Expressiveness: 1=Animated, 2=StationaryPerformance: 1=Congruent, 2=ErroneousPart: 1=Before Interaction, 2=After Interacting with Congruent Robot, 3=After Interacting with Erroneous RobotTask: 1=Island Survival, 2=Save the ArtAgree: 0=Participant did not agree with Robot's suggestion, 1=Participant agreed with Robot's suggestion.Change: 0=Participant did not change initial choice according to Robot's suggestion, 1=Participant changed initial choice according to Robot's suggestion.Influe: (Influence) 0=Participant did not agree with Robot's suggestion (hence did not change), 0.5=Participant agreed with Robot's suggestion, but did not change initial decision, 1=Participant agreed and changed initial choice according to Robot's suggestion.
+
+3)ELISASalivaryOxytocin.xlsxThis spreadsheet contains all ELISA test values for salivary oxytocin concentration for 40 participants (M110-M149).
+
+Task conditions and assigned index values for us in this file are listed below:Expressiveness: 1=Animated, 2=StationaryPerformance: 1= Before Interaction, 2= After Interacting with Congruent Robot, 3= After Interacting with Erroneous RobotTestAttempt: Every sample was tested twice.Concentration(pg/ml): Oxytocin concentration measured in the sample.Mean_concentration(pg/ml): Average of the 2 test attempts of the same sample.CV: Coefficient of variation.
+
+4)Fig5ModeratedMediation.sav, Fig6ModeratedMediation.sav Fig5ModeratedMediation.xlsx, and Fig6ModeratedMediation.xlsx:These spreadsheets contain all the information used in the mediation analysis for Figure 5 and Figure 6 for 40 participants (M110-M149).
+
+Task conditions and assigned index values for us in this file are listed below:Express: Expressiveness condition. 0=Stationary, 1=AnimatedPrfmnce: Performance condition. 0=Erroneous, 1=CongruentPart: 1=Before Interaction, 2=After Interacting with Congruent Robot, 3=After Interacting with Erroneous RobotTask: 1=Island Survival, 2=Save the ArtOptode1-16: Average HbO concentration changes for the specified task block.LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4.LMPFC: Left medial PFC activity, calculated by the average of Optodes 5-8.RMPFC: Right medial PFC activity, calculated by the average of Optodes 9-12.RDLPFC: Right dorsolateral PFC activity, calculated by the average of Optodes 13-16.OTLevel: Oxytocin levels(pg/ml).OTDiff: Oxytocin difference between the collection time points (pg/ml).Agree: 0=Participant did not agree with Robot's suggestion, 1=Participant agreed with Robot's suggestion.Change: 0=Participant did not change initial choice according to Robot's suggestion, 1=Participant changed initial choice according to Robot's suggestion.Influe: (Influence) 0=Participant did not agree with Robot's suggestion (hence did not change), 0.5=Participant agreed with Robot's suggestion, but did not change initial decision, 1=Participant agreed and changed initial choice according to Robot's suggestion.Rapport: Rapport Questionnaire total score.Anxiety: STAI-6 total score.Anger: STAXI-S total score.Trust: MDMT total score.EyeGaze: The time of eye contact in seconds (s).Talking: The time of talking in seconds (s).
+
+The SPSS scripts that also applies moderated mediation results in the paper is included (Fig5moderatedmediation.sps and Fig6moderatedmediation.sps) and works with .sav file. (Usable in SPSS v29.0 (https://www.ibm.com/spss), before running the script PROCESS macro v4.2 (Hayes, 2018) needs to be installed)
+
+5)QuestionnaireState.xlsx:This spreadsheet contains the information and scales for State Questionnaires:STAI-6 (State-Trait Anxiety Inventory - 6 Item Scale),STAXI-S (State-Trait Anger Expression Inventory - State section),MDMT (Multi-Dimensional Measure of Trust),RQ (Rapport Questionnaire)for the 50 participants (M100-M149).MDMT was collected only after interactions with the Congruent and Erroneous robots.
+
+Task conditions and assigned index values for us in this file are listed below:Expressiveness: 1=Animated, 2=StationaryPerformance: 1=Before Interaction, 2=After Interacting with Congruent Robot, 3=After Interacting with Erroneous Robot.
+
+6)QuestionnaireTrait.xlsx:This spreadsheet contains the information and scales for Trait Questionnaires:IRI (Interpersonal Reactivity index),PANAS (Positive And Negative Affect Schedule),STAI-T (State-Trait Anxiety Inventory - Trait Section),STAXI-T (State-Trait Anger Expression Inventory - Trait Section),NEO-FFI (NEO Five-Factor Inventory: Neuroticism, Extraversion, Openness to Experience, Agreeableness, and Conscientiousness),CFQ (Cambridge Friendship Questionnaire)for the 50 participants (M100-M149).The last two questions in CFQ were excluded from scoring due to being missing for 27 participants because of technical issues.
+
+7)ValidationStudy folder
+
+This dataset contains the all the raw data of fNIRS, salivary oxytocin levels, behavioral measures and self-reported questionnaire responses collected for the validation study. This folder contains the following files:
+
+a)ValidationStudyBehavioral.xlsx
+
+This spreadsheet contains the performance measures (the number of successful braids made) for the Rope Tying task. Task conditions and assigned index values for us in this file are listed below:Session: Session numberPerformance: 1=Congruent, 2=ErroneousOrder: 1=Congruent-First Group, 2=Erroneous-First Group Braids: The number of successful braids made.for 24 participants in the validation study.
+
+b)ValidationStudyfNIRS.xlsx
+
+This spreadsheet contains the preprocessed and spatiotemporally averaged oxygenated hemoglobin change data for the Rope Tying task. Each data point represents a block for the task. Task conditions and assigned index values for us in this file are listed below:
+
+Session: Session numberPerformance: 1=Congruent, 2=ErroneousOrder: 1=Congruent-First Group, 2=Erroneous-First GroupOptode1-16: Average HbO concentration changes for the specified task block for each optode.LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4.LMPFC: Left medial PFC activity, calculated by the average of Optodes 5-8.RMPFC: Right medial PFC activity, calculated by the average of Optodes 9-12.RDLPFC: Right dorsolateral PFC activity, calculated by the average of Optodes 13-16.for 24 participants in the validation study.
+
+c)ValidationStudyOxytocin.xlsx
+
+This spreadsheet contains all ELISA test values for salivary oxytocin concentration in the validation study for 24 participants.
+
+Task conditions and assigned index values for us in this file are listed below:Session: Session numberTime: 1= Before Interaction, 2= After InteractionPerformance: 1=Congruent, 2=ErroneousTestAttempt: Every sample was tested twice.Concentration(pg/ml): Oxytocin concentration measured in the sample.Mean_concentration(pg/ml): Average of the 2 test attempts of the same sample.CV (%): Coefficient of variation.
+
+d)ValidationStudyTraitQuestionnaires.xlsx
+
+This spreadsheet contains the information and scales for Trait Questionnaires:IRI (Interpersonal Reactivity index),PANAS (Positive And Negative Affect Schedule),STAI-T (State-Trait Anxiety Inventory - Trait Section),STAXI-T (State-Trait Anger Expression Inventory - Trait Section),NEO-FFI (NEO Five-Factor Inventory: Neuroticism, Extraversion, Openness to Experience, Agreeableness, and Conscientiousness),CFQ (Cambridge Friendship Questionnaire)for 24 participants in the validation study.
+
+8) SensitivityAnalysis folder
+
+This folder contains R script and data for 1) OT changes and elapsed time as a covariate; and 2) analysis of behavior of influence as an ordinal scale using cumulative link mixed models (CLMM) as a additional sensitivity analysis as described in supplementary material.
+
+9) ObservedPowerAnalysis folder
+
+This folder contains R script and data to run a simulation-based observed power analysis for the linear mixed-effects models in the main and validation studies using “simr” package in RStudio.
+
+References:Ayaz, H., Shewokis, P. A., Curtin, A., Izzetoglu, M., Izzetoglu, K., \& Onaral, B. (2011). Using MazeSuite and Functional Near Infrared Spectroscopy to Study Learning in Spatial Navigation. J Vis Exp(56), e3443. https://doi.org/10.3791/3443Ayaz, H. Functional near infrared spectroscopy based brain computer interface, Drexel University (2010).Hayes, A. F. Partial, conditional, and moderated moderated mediation: Quantification, inference, and interpretation. Communication Monographs 85, 4-40 (2018). https://doi.org/10.1080/03637751.2017.1352100
+
+## record > related identifiers
+
+IsVersionOf DOI 10.5281/zenodo.20942414

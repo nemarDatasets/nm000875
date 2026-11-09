@@ -35,6 +35,42 @@
       "confidence": "stated",
       "source": ".nir header (105 files) and the release spreadsheets (Fig5ModeratedMediation.xlsx columns, README item 4)",
       "quote": "Model 2000S Imager, Port 1, HD, 18 optodes / LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4. LMPFC ... Optodes 5-8. RMPFC ... Optodes 9-12. RDLPFC ... Optodes 13-16."
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        730,
+        850
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.20942415, record > description (Abstract), paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "in the order of 730nm light, Ambient light, and 850nm light",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_channels": {
+      "value": 16,
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.20942415, record > description (Abstract), paragraph 30 (paper/report match 2026-11-08)",
+      "quote": "Optode1-16: Average HbO concentration changes for the specified task block for each optode.",
+      "note": "paper/report match verdict disagree: the deposited data show 18; the data were kept (16 'optodes' (fNIR Devices channel naming) in the averaged spreadsheets; the raw files hold 18)"
+    },
+    "placement.regions": {
+      "value": [
+        "left dorsolateral PFC",
+        "left medial PFC",
+        "right medial PFC",
+        "right dorsolateral PFC"
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.20942415, record > description (Abstract), paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4.LMPFC: Left medial PFC activity",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 50,
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.20942415, record > description (Abstract), paragraph 7 (paper/report match 2026-11-08)",
+      "quote": "All raw light intensity data for 50 participants",
+      "note": "paper/report match verdict disagree: the deposited data show 49; the data were kept (main study; the release notes technical issues for one participant (deposit 49))"
     }
   },
   "confidence_classes": {
