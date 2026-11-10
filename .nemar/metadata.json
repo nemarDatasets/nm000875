@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 participants during face-to-face decision-making interactions with a humanoid robot. Parts 1 and 2 were recorded during interaction with a Congruent robot, and Part 3 during interaction with an Erroneous robot. It accompanies a study of multilevel dynamics of brain, hormones, mind, and behavior in social human-robot interaction. The data are provided as raw continuous-wave light intensity at 730 and 850 nm in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Recordings were acquired with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio Modern. Raw light-intensity .nir files and keyboard and network marker files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Topoglu, Yigit": {
       "orcid": "0000-0002-5588-8671",
@@ -82,6 +87,29 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "human-robot interaction"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "decision-making"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "humanoid robot"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.20942415",
@@ -91,7 +119,7 @@
     {
       "identifier": "10.1126/scirobotics.aec1762",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000875",
@@ -109,45 +137,30 @@
       "relation_type": "References"
     }
   ],
-  "title": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "1013 MB (106 files)"
+    "1.29 GB (108 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset is a private NEMAR copy of the fNIRS subset of the public multimodal Zenodo release (doi:10.5281/zenodo.20942415). It contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 participants during face-to-face decision-making interactions with a humanoid robot. Recordings were made with an 18-optode fNIR Devices Model 2000S imager. Parts 1 and 2 were recorded with a Congruent robot, and Part 3 with an Erroneous robot. This BIDS-NIRS (SNIRF) version contains raw continuous-wave light-intensity data at 730 and 850 nm, with event markers. Only the fNIRS subset of the multimodal release was converted. The hormone, questionnaire, behavioral, and derived HbO/HbR files are not included and remain available from the source repository. This copy is not intended as a new publication; please obtain and cite the original release and the associated paper.",
-  "methods_description": "Raw continuous-wave light intensity was recorded at 10 Hz at 730 and 850 nm with an fNIR Devices Model 2000S Imager (18 optodes) using COBI Studio Modern. Sessions covered interaction with a Congruent robot (Parts 1 and 2) and an Erroneous robot (Part 3). Marker files from keyboard and network (robot control panel) events were converted to SNIRF stim groups. Signals were not filtered, resampled, or rescaled.",
-  "keywords": [
+  "funding_references": [
     {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "human-robot interaction"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "decision-making"
-    },
-    {
-      "term": "social interaction"
+      "funder_name": "United States Air Force Office of Scientific Research",
+      "award_number": "FA9550-18-1-0455"
     }
   ],
-  "source_hash": "88329e0d50779e0666b62e55de156f090887676592918d40c07a1de5eccb5467"
+  "source_hash": "7ca326c96fc477d92df0336b141bde3293aa7378d0e5098f32012b03e596a189"
 }
