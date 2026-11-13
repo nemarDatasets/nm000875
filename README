@@ -81,7 +81,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - Repository record: Topoglu, Yigit (first author) (2026). Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction. https://doi.org/10.5281/zenodo.20942415
 - Association with this dataset: no-paper (data statement: Zenodo record 10.5281/zenodo.20942415 (raw fNIRS, oxytocin, behaviour, questionnaires of the multimodal HRI study); the Science Robotics paper ( [...]; N: 50 participants with raw fNIRS (one with technical issues); 24 in a validation study / deposit 49 sub-* folders, 105 sessions; task: face-to-face decision-making with a humanoid robot (Island Survival, Save the Art) / deposit TaskName hri; device: raw light intensity at 730/850 nm + ambient per optode (fNIR Devices / COBI) / deposit fNIR Devices 2000S Imager; 18 optodes; 730/850; 10 Hz; authors: Topoglu Y., ..., Ayaz H. / deposit same nine authors).
-- Checked against this deposit at commit 7171e4b6f2e7 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 7171e4b6f2e7 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.5281_zenodo.20942415.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (1): device.wavelengths_nm (730, 850).
 - Filled in from the repository record (0): no BIDS metadata field.

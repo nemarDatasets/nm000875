@@ -2,7 +2,7 @@
 
 - Repository record: Topoglu, Yigit (first author) (2026). Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction. https://doi.org/10.5281/zenodo.20942415
 - Association: no-paper (data statement: Zenodo record 10.5281/zenodo.20942415 (raw fNIRS, oxytocin, behaviour, questionnaires of the multimodal HRI study); the Science Robotics paper ( [...]; N: 50 participants with raw fNIRS (one with technical issues); 24 in a validation study / deposit 49 sub-* folders, 105 sessions; task: face-to-face decision-making with a humanoid robot (Island Survival, Save the Art) / deposit TaskName hri; device: raw light intensity at 730/850 nm + ambient per optode (fNIR Devices / COBI) / deposit fNIR Devices 2000S Imager; 18 optodes; 730/850; 10 Hz; authors: Topoglu Y., ..., Ayaz H. / deposit same nine authors).
-- Match made by the facts lane against commit 7171e4b6f2e701f13f59127fa7a7446ed23200d5; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 7171e4b6f2e7 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
