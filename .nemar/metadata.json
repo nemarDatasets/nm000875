@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 participants during face-to-face decision-making interactions with a humanoid robot. Parts 1 and 2 were recorded during interaction with a Congruent robot, and Part 3 during interaction with an Erroneous robot. It accompanies a study of multilevel dynamics of brain, hormones, mind, and behavior in social human-robot interaction. The data are provided as raw continuous-wave light intensity at 730 and 850 nm in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Recordings were acquired with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio Modern. Raw light-intensity .nir files and keyboard and network marker files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 participants during face-to-face decision-making with a humanoid robot. Parts 1 and 2 were recorded during interaction with a Congruent robot and Part 3 during interaction with an Erroneous robot. It is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release and accompanies a study of the brain, hormone, mind and behavior dynamics of social human-robot interaction. The data are raw continuous-wave (CW) light intensity (amplitude) recordings at 730 and 850 nm only; derived hemoglobin concentration (HbO/HbR) files, behavioral and hormone data are not included in this copy.",
+  "methods_description": "Raw continuous-wave light intensity at 730 and 850 nm was recorded at 10 Hz with an fNIR Devices Model 2000S Imager (18 optodes over the prefrontal cortex) using COBI Studio Modern. Keyboard and robot control panel markers were converted to events. The .nir files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,9 +92,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "human-robot interaction"
     },
     {
@@ -104,7 +101,7 @@
       "term": "decision-making"
     },
     {
-      "term": "social interaction"
+      "term": "social cognition"
     },
     {
       "term": "humanoid robot"
@@ -137,6 +134,12 @@
       "relation_type": "References"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "United States Air Force Office of Scientific Research",
+      "award_number": "FA9550-18-1-0455"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -156,11 +159,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "United States Air Force Office of Scientific Research",
-      "award_number": "FA9550-18-1-0455"
-    }
-  ],
-  "source_hash": "7ca326c96fc477d92df0336b141bde3293aa7378d0e5098f32012b03e596a189"
+  "source_hash": "f5b8b5788add5d16a2fcfbc07e923d0151072b6ca8e3e4281c0302fb7971ebca"
 }
