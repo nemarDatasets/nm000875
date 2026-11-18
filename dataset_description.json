@@ -36,5 +36,6 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/scirobotics.aec1762).",
   "Funding": [
     "United States Air Force Office of Scientific Research, FA9550-18-1-0455"
-  ]
+  ],
+  "Version": "1.0.9"
 }
