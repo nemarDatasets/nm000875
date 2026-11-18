@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
-  "description": "Continuous-wave fNIRS recordings of prefrontal cortex activity from 49 participants during face-to-face social decision-making interactions with a humanoid robot. Parts 1 and 2 were recorded during interaction with a Congruent robot, and Part 3 during interaction with an Erroneous robot. The dataset contains raw light-intensity data at 730 and 850 nm from an 18-optode fNIR Devices imager, converted to BIDS-NIRS (SNIRF). It accompanies a study of multilevel dynamics of brain, hormones, mind, and behavior in social human-robot interaction.",
-  "methods_description": "Data were recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm) using COBI Studio Modern. The sampling rate of 10 Hz is not stated by the release; it was derived from the data (median time step of 0.1 s in all 105 recordings). Recordings were made over prefrontal cortex during interaction with a humanoid robot, with keyboard and network markers logging events. Raw light-intensity .nir files were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 49 participants during face-to-face decision-making interactions with a humanoid robot. Recordings cover a Congruent robot condition (Parts 1 and 2) and an Erroneous robot condition (Part 3), totaling about 48 hours across 105 recordings. The data are raw continuous-wave light intensity at 730 and 850 nm from an 18-optode fNIR Devices Model 2000S imager, converted to BIDS-NIRS (SNIRF) from a public Zenodo release.",
+  "methods_description": "Data were recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm plus ambient light) using COBI Studio Modern at about 10 Hz. Keyboard and network (robot control panel) markers were recorded as events. Raw light-intensity tables were converted unchanged to SNIRF continuous-wave amplitude channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -89,7 +89,7 @@
   },
   "keywords": [
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "fNIRS"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -97,21 +97,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Robotics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012371"
+      "term": "prefrontal cortex"
     },
     {
       "term": "human-robot interaction"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "decision-making"
     },
     {
-      "term": "social decision-making"
-    },
-    {
-      "term": "humanoid robot"
+      "term": "social interaction"
     }
   ],
   "related_identifiers": [
@@ -166,5 +161,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "4b6ae910121a37509f8cdb70a891ad15d0c2eff8f6f1ced9fa3c2a1e9fc59f54"
+  "source_hash": "9a5ddd2dc231a229fdc1b9e0dbfce458b4c4bb0ff368309189afea95ec8ef27e"
 }
