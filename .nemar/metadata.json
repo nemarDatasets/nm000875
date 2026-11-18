@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 49 participants during face-to-face decision-making interactions with a humanoid robot. Recordings cover a Congruent robot condition (Parts 1 and 2) and an Erroneous robot condition (Part 3), totaling about 48 hours across 105 recordings. The data are raw continuous-wave light intensity at 730 and 850 nm from an 18-optode fNIR Devices Model 2000S imager, converted to BIDS-NIRS (SNIRF) from a public Zenodo release.",
-  "methods_description": "Data were recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm plus ambient light) using COBI Studio Modern at about 10 Hz. Keyboard and network (robot control panel) markers were recorded as events. Raw light-intensity tables were converted unchanged to SNIRF continuous-wave amplitude channels.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 participants during face-to-face decision-making with a humanoid robot. Participants interacted with a Congruent robot in Parts 1 and 2 and with an Erroneous robot in Part 3. The data are raw continuous-wave light intensity at 730 and 850 nm from 18 optodes over the prefrontal cortex, converted to BIDS-NIRS (SNIRF) from the Zenodo release.",
+  "methods_description": "Recordings were acquired with an fNIR Devices Model 2000S Imager with 18 optodes at 730 and 850 nm, sampled at about 10 Hz and recorded with COBI Studio Modern. Keyboard and network markers from the robot control panel were converted to events. Raw light intensity was written to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,11 +92,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
@@ -107,6 +102,11 @@
     },
     {
       "term": "social interaction"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -161,5 +161,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "9a5ddd2dc231a229fdc1b9e0dbfce458b4c4bb0ff368309189afea95ec8ef27e"
+  "source_hash": "ef9a5948a8ca5790a3d05fe7ca058916f07fe34a69209034f8f9ac6ea8e4cd84"
 }
