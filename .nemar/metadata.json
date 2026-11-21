@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 participants during face-to-face decision-making with a humanoid robot. Participants interacted with a Congruent robot in Parts 1 and 2 and with an Erroneous robot in Part 3. The data are raw continuous-wave light intensity at 730 and 850 nm from 18 optodes over the prefrontal cortex, converted to BIDS-NIRS (SNIRF) from the Zenodo release.",
-  "methods_description": "Recordings were acquired with an fNIR Devices Model 2000S Imager with 18 optodes at 730 and 850 nm, sampled at about 10 Hz and recorded with COBI Studio Modern. Keyboard and network markers from the robot control panel were converted to events. Raw light intensity was written to SNIRF without filtering or resampling.",
+  "pipeline_stage": "validated",
+  "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 participants during face-to-face decision-making interactions with a humanoid robot. It supports a study of multi-level dynamics of brain, hormone, mind, and behavior in social human-robot interaction. Recordings were made in sessions with a Congruent robot and an Erroneous robot. They are provided as raw continuous-wave light intensity at 730 and 850 nm, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Prefrontal activity was recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm) using COBI Studio Modern, sampled at 10 Hz. Parts 1 and 2 were recorded during interaction with a Congruent robot, and Part 3 during interaction with an Erroneous robot. Keyboard and network markers from the robot control panel were converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,21 +92,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
       "term": "human-robot interaction"
     },
     {
-      "term": "decision-making"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "social interaction"
+      "term": "social decision-making"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "oxytocin"
+    },
+    {
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -159,7 +157,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "ef9a5948a8ca5790a3d05fe7ca058916f07fe34a69209034f8f9ac6ea8e4cd84"
+  "source_hash": "e3a6074dce2f1e0621e0c0c2804d52d5b33c11da96fbe8b2b3f2827437346800"
 }
