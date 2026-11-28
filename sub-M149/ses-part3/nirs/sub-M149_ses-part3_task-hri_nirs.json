@@ -45,5 +45,6 @@
       "Source": ".nir header (105 files) and the release spreadsheets (Fig5ModeratedMediation.xlsx columns, README item 4)",
       "Quote": "Model 2000S Imager, Port 1, HD, 18 optodes / LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4. LMPFC ... Optodes 5-8. RMPFC ... Optodes 9-12. RDLPFC ... Optodes 13-16."
     }
-  }
+  },
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
