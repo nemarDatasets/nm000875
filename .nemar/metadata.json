@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 50 male participants during face-to-face decision-making and interaction with a humanoid robot (Pepper). Parts 1 and 2 were recorded during interaction with a Congruent robot, and Part 3 during interaction with an Erroneous robot. The release is a BIDS-NIRS conversion (SNIRF) of raw continuous-wave light-intensity data at 730 and 850 nm from 18 optodes, and it supports multilevel analyses of brain, hormone, mind, and behavior in social human-robot interaction.",
-  "methods_description": "Raw continuous-wave light intensity was recorded at 10 Hz with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm plus ambient light) using COBI Studio Modern. Keyboard and network (robot control panel) markers were converted to events. The original .nir files were converted to SNIRF without filtering, resampling, or rescaling.",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants during face-to-face decision-making with a humanoid robot (Pepper). Recordings were acquired during interaction with a Congruent robot (parts 1 and 2) and an Erroneous robot (part 3). The study examines multi-level dynamics of brain, hormone, mind, and behavior in social human-robot interaction. This BIDS-NIRS copy provides raw continuous-wave light-intensity data in SNIRF format.",
+  "methods_description": "Raw light intensity at 730 and 850 nm, plus ambient light, was recorded at 10 Hz from 18 prefrontal optodes using an fNIR Devices Model 2000S Imager with COBI Studio Modern. Keyboard and network (robot control panel) markers were converted to events. Recordings were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,21 +95,21 @@
       "term": "human-robot interaction"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "social robot"
+      "term": "Clinical Decision-Making",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000066491"
     },
     {
       "term": "trust"
     },
     {
-      "term": "oxytocin"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "social robot"
     }
   ],
   "related_identifiers": [
@@ -170,5 +170,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "130c598dbb8c43b655d70f4b0cc84b5f4cd7ca7d2f4f5c4a0311d0e380400b29"
+  "source_hash": "07d4289f0695d55376ccda7414fdcc1a5f070745e6f6e5d58de81f1a13ec3197"
 }
