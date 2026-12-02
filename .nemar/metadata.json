@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants during face-to-face decision-making interactions with a humanoid robot (Pepper). Parts 1 and 2 were recorded during interaction with a Congruent robot and Part 3 during interaction with an Erroneous robot. The study examines multilevel dynamics of brain, hormone, mind, and behavior in social human-robot interaction. The data are raw continuous-wave light intensity recordings converted to BIDS-NIRS (SNIRF) from a public Zenodo release. Hormone (oxytocin), behavioral and questionnaire data from the original study are not included in this copy; they remain available from the source repository.",
-  "methods_description": "Raw continuous-wave light intensity was recorded at 730 and 850 nm with an fNIR Devices Model 2000S Imager (18 optodes, 10 Hz) over prefrontal cortex using COBI Studio Modern. Keyboard and robot control panel markers were recorded alongside the signals. Recordings were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants interacting with a social robot (Pepper) in a human-robot interaction paradigm. Parts 1 and 2 were recorded during interaction with a Congruent robot and Part 3 during interaction with an Erroneous robot. The release is a BIDS-NIRS (SNIRF) conversion of the public Zenodo deposit, which links brain activity with hormone, mind, and behavior measures across multiple levels.",
+  "methods_description": "Raw light intensity was recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio. Recordings were converted unchanged to SNIRF continuous-wave amplitude channels, with keyboard and network (robot control panel) markers converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,46 +95,19 @@
       "term": "human-robot interaction"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "social robot"
+      "term": "social robots"
     },
     {
       "term": "trust"
     },
     {
-      "term": "decision-making"
+      "term": "prefrontal cortex"
     },
     {
       "term": "oxytocin"
     },
     {
-      "term": "hormones"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Robotics",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Trust",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Oxytocin",
-      "subject_scheme": "MeSH"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -146,7 +119,7 @@
     {
       "identifier": "10.1126/scirobotics.aec1762",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000875",
@@ -186,7 +159,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -195,5 +167,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "034b4cbc90a8cb06bbfaa66159440aba763f9a0c029ca9816af23ef8fcbcc3dd"
+  "source_hash": "3c72dda9f8aa0b7b970501bac59032dd705f9da57ed4e8cdc2db198369ffc2d1"
 }
