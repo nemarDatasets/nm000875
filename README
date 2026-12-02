@@ -1,6 +1,11 @@
-# Prefrontal fNIRS during face-to-face decision-making with a humanoid robot (Topoglu et al. 2026)
+# Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+
+
+## Citation and contact
+
+Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A., Li, Xingnan, Gratch, Jonathan, de Visser, Ewart J., Ayaz, Hasan. "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction". https://zenodo.org/records/20942415. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -11,6 +16,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0
 - Associated paper: doi:10.1126/scirobotics.aec1762 [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Drexel University Institutional Review Board; written informed consent obtained from all 50 participants. Quoted from the open-access companion paper for this exact 50-participant Pepper HRI cohort, Rothstein, de Visser, Topoglu, Joshi, Kounios, Kruger, & Ayaz (2022), AHFE International, doi:10.54941/ahfe1001829, pp. 142-143: "Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). ... Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board.".
+
+
+## At a glance
+
+- 49 participant(s); 105 SNIRF recording(s); task(s): hri; device (sidecar): fNIR Devices 2000S Imager; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

@@ -30,7 +30,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.20942415",
+      "DOI": "10.5281/zenodo.20942415",
       "URL": "https://zenodo.org/records/20942415"
     }
   ],
@@ -38,7 +38,7 @@
   "Funding": [
     "United States Air Force Office of Scientific Research, FA9550-18-1-0455"
   ],
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "Drexel University Institutional Review Board; written informed consent obtained from all 50 participants. Quoted from the open-access companion paper for this exact 50-participant Pepper HRI cohort, Rothstein, de Visser, Topoglu, Joshi, Kounios, Kruger, & Ayaz (2022), AHFE International, doi:10.54941/ahfe1001829, pp. 142-143: \"Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). ... Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board.\""
   ]
