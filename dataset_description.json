@@ -31,7 +31,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.20942415",
-      "URL": "https://zenodo.org/records/20942415"
+      "URL": "https://zenodo.org/records/20942415",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/scirobotics.aec1762).",

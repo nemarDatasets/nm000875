@@ -5,7 +5,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A., Li, Xingnan, Gratch, Jonathan, de Visser, Ewart J., Ayaz, Hasan. "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction". https://zenodo.org/records/20942415. This deposit is a signal-identical BIDS conversion of that release.
+Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A., Li, Xingnan, Gratch, Jonathan, de Visser, Ewart J., Ayaz, Hasan. "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction". https://zenodo.org/records/20942415. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -26,7 +26,7 @@ Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A.
 
 ## At a glance
 
-- 49 participant(s); 105 SNIRF recording(s); task(s): hri; device (sidecar): fNIR Devices 2000S Imager; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 49 participant(s); 105 SNIRF recording(s); task(s): hri; device (sidecar): fNIR Devices 2000S Imager; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
