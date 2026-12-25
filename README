@@ -1,13 +1,13 @@
 # Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy; they are available from the Zenodo record below.
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 
 ## Citation and contact
 
-Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A., Li, Xingnan, Gratch, Jonathan, de Visser, Ewart J., Ayaz, Hasan. "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction". https://zenodo.org/records/20942415. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A., Li, Xingnan, Gratch, Jonathan, de Visser, Ewart J., Ayaz, Hasan. "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction". https://zenodo.org/records/20942415. This deposit is a BIDS conversion of that release.
 
 ## Source
 
@@ -20,15 +20,15 @@ Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A.
 - Associated paper: doi:10.1126/scirobotics.aec1762 [dataset config (reviewed)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence: the Zenodo record and its DataCite metadata state CC-BY-4.0. The DataCite metadata also carries a "Copyright (C) 2026" entry with an In Copyright rights statement.
 - Ethics approvals recorded in dataset_description.json: Drexel University Institutional Review Board; written informed consent obtained from all 50 participants. Quoted from the open-access companion paper for this exact 50-participant Pepper HRI cohort, Rothstein, de Visser, Topoglu, Joshi, Kounios, Kruger, & Ayaz (2022), AHFE International, doi:10.54941/ahfe1001829, pp. 142-143: "Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). ... Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board.".
 
 
 ## At a glance
 
-- 49 participant(s); 105 SNIRF recording(s); task(s): hri; device (sidecar): fNIR Devices 2000S Imager; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 49 participant(s); 105 SNIRF recording(s); task(s): hri; device (sidecar): fNIR Devices 2000S Imager; sampling 10.0 Hz (details in Conversion below).
 
 ## Contents of this copy
 
@@ -50,7 +50,7 @@ Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A.
 ## Conversion
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The .nir files hold 18 optodes (header 'Model 2000S Imager, Port 1, HD, 18 optodes'), each with a 730 nm, an ambient and an 850 nm light column; the probe geometry is not in the release, so source/detector indices are the optode numbers (S<k>_D<k>); no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: COBI Studio Modern .nir (fNIR Devices) text recording: raw light intensity per optode at 730 and 850 nm written as CW amplitude (detector counts, unit not stated); the ambient-light column of each optode is kept as SNIRF aux ambient_optode<k>; source/detector = optode number (probe geometry not in the release); events: every row of the _Mark1.mrk (keyboard) and _Mark2.mrk (network, robot control panel) files -> trial_type Mark<k>_<value>, onset = marker time (same time origin as the .nir), duration not stated; the device baseline period (-2 Baseline Started .. -4 Baseline end) -> baseline; missing samples: where the .nir sample counter skips samples, those rows are NaN (aux source_time NaN) so the time vector stays regular; time vector rebuilt from the sample counter of the .nir file (one sample per 0.1 s); the release time column (a few ms of jitter) is kept as SNIRF aux source_time.
 
@@ -86,10 +86,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - probe geometry (source and detector positions of the 18 optodes) is not in the release: each optode is written as S<k>_D<k>; the release spreadsheets name optodes 1-16 by region (left dorsolateral PFC = optodes 1-4, left medial = 5-8, right medial = 9-12, right dorsolateral = 13-16); optodes 17-18 are not described.
 - participant demographics are not in the release files converted here.
 
-## Source data, code and quality checks (version 1.0.1)
+## Code and quality checks (version 1.0.1)
 
-- sourcedata/zenodo_20942414/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/: the conversion code and inputs used for this copy, run.sh to rerun it on a downloaded copy of the release, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 
@@ -98,7 +97,6 @@ Acquisition facts that the recording files do not state, with where each value c
 - Repository record: Topoglu, Yigit (first author) (2026). Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction. https://doi.org/10.5281/zenodo.20942415
 - Association with this dataset: no-paper (data statement: Zenodo record 10.5281/zenodo.20942415 (raw fNIRS, oxytocin, behaviour, questionnaires of the multimodal HRI study); the Science Robotics paper ( [...]; N: 50 participants with raw fNIRS (one with technical issues); 24 in a validation study / deposit 49 sub-* folders, 105 sessions; task: face-to-face decision-making with a humanoid robot (Island Survival, Save the Art) / deposit TaskName hri; device: raw light intensity at 730/850 nm + ambient per optode (fNIR Devices / COBI) / deposit fNIR Devices 2000S Imager; 18 optodes; 730/850; 10 Hz; authors: Topoglu Y., ..., Ayaz H. / deposit same nine authors).
 - Checked against this deposit at commit 7171e4b6f2e7 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.5281_zenodo.20942415.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (1): device.wavelengths_nm (730, 850).
 - Filled in from the repository record (0): no BIDS metadata field.
 - Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): placement.regions (left dorsolateral PFC, left medial PFC, right medial PFC, right dorsolateral PFC).

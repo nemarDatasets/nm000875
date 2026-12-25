@@ -8,3 +8,5 @@
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
+
+sourcedata/ is not part of this copy. To rerun, download the release from https://zenodo.org/records/20942415 into sourcedata/zenodo_20942414/.

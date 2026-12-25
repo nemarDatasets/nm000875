@@ -1,3 +1,7 @@
+1.0.15 2026-12-25
+	- README: removed statements about files under sourcedata/, which are not part of this copy; licence statement updated.
+	- code/: removed local file-system paths and contact emails. No data file changed.
+
 1.0.14 2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: SourceDatasets DOI bare.
