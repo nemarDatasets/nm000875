@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants interacting with a social humanoid robot (Pepper) in a human-robot interaction paradigm. Recordings cover interaction with a Congruent robot (Parts 1 and 2) and an Erroneous robot (Part 3), and were acquired with an 18-optode fNIR Devices 2000S imager at 10 Hz. The release was converted to BIDS-NIRS (SNIRF) and accompanies a study of the multilevel dynamics of brain, hormone, mind, and behavior in social human-robot interaction.",
-  "methods_description": "Prefrontal fNIRS was recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio. Raw light-intensity .nir files with keyboard and network marker files were converted to SNIRF CW amplitude channels without filtering or resampling. Sessions correspond to interaction with a Congruent robot (Parts 1 and 2) or an Erroneous robot (Part 3).",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants interacting with a social robot (Pepper) in a human-robot interaction paradigm. Parts 1 and 2 were recorded during interaction with a Congruent robot, and Part 3 during interaction with an Erroneous robot. The study examines multi-level dynamics of brain activity, hormones, mind, and behavior, and the dataset provides raw continuous-wave light-intensity data converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Prefrontal fNIRS was recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio Modern. Raw light-intensity .nir files and keyboard/network marker files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -101,6 +101,9 @@
       "term": "trust"
     },
     {
+      "term": "oxytocin"
+    },
+    {
       "term": "prefrontal cortex"
     }
   ],
@@ -148,7 +151,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.28 GB (213 files)"
+    "1.98 GB (211 files)"
   ],
   "formats": [
     ".html",
@@ -161,5 +164,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "886916b5f4888aff5f43a08764438e29bd8b4b2929a7b9f63bb778ae1f4c3c63"
+  "source_hash": "35fa2bf0dce75d9004819aac7039710335493f13ead72443c764f5a5ba3f267d"
 }
