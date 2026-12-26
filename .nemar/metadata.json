@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants interacting with a social robot (Pepper) in a human-robot interaction paradigm. Parts 1 and 2 were recorded during interaction with a Congruent robot, and Part 3 during interaction with an Erroneous robot. The study examines multi-level dynamics of brain activity, hormones, mind, and behavior, and the dataset provides raw continuous-wave light-intensity data converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Prefrontal fNIRS was recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio Modern. Raw light-intensity .nir files and keyboard/network marker files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the prefrontal cortex from 49 male participants during social interaction with a robot. Part of a multilevel study of brain, hormone, mind, and behavior, the sessions cover interaction with a Congruent robot and with an Erroneous robot. Recordings were made with an fNIR Devices 2000S imager (18 optodes, 730 and 850 nm, 10 Hz) and are provided as raw continuous-wave light intensity in BIDS-NIRS (SNIRF) format, converted from the public Zenodo release.",
+  "methods_description": "Prefrontal fNIRS was recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio Modern. Participants interacted with a Congruent robot (Parts 1 and 2) and an Erroneous robot (Part 3). Keyboard and network markers were recorded as events. Raw light intensity was converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,16 +95,16 @@
       "term": "human-robot interaction"
     },
     {
-      "term": "social robot"
-    },
-    {
-      "term": "trust"
+      "term": "prefrontal cortex"
     },
     {
       "term": "oxytocin"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "social interaction"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -164,5 +164,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "35fa2bf0dce75d9004819aac7039710335493f13ead72443c764f5a5ba3f267d"
+  "source_hash": "3d2416742c0cad1a60b6e8717b73168f3cf60dadaa5c5e1bf2e29707cc45b261"
 }
