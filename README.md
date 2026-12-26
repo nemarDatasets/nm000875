@@ -39,6 +39,16 @@ Each recording has 36 continuous-wave amplitude channels from an fNIR Devices 20
 
 The median sample interval in the source tables was 0.1 seconds. The converter rebuilt the 10 Hz time axis from the sample counter without filtering or resampling the intensities. Missing samples appear as NaN. Auxiliary series retain relative source times and ambient light for each optode. The SNIRF measurement date and time fields contain `unknown`.
 
+## Channel quality
+
+Of 3,780 channel traces across the 105 recordings, 73 in 46 recordings are marked `bad` in the channel tables. Each affected row gives the measured reason in `status_description`. The raw samples are unchanged.
+
+- Ten traces were constant in more than 20% of complete, non-overlapping one-second windows.
+- Those ten and another 62 traces had identical values in more than half of adjacent sample pairs.
+- In one other trace, the same extreme value occurred in more than 5% of samples. This can indicate clipping.
+
+The checks apply to each channel within a recording. A `good` label means that none of these thresholds was exceeded. To reproduce the flags after conversion, run `python code/qc/mark_channels.py` from the dataset root with NumPy and h5py installed.
+
 ## Events
 
 The SNIRF stimulus groups contain 15,979 rows. The 105 events tables contain 15,976 events after collapsing three repeated rows. The baseline spans the device baseline period. Mark1 records keyboard input and Mark2 records network messages from the robot control panel. Marker durations are unspecified.

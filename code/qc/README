@@ -22,3 +22,13 @@
 ## Interpreting the distance check
 
 The original distance check counted pairs with a separation greater than zero and below 15 mm. The source recordings lack optode coordinates. The zeros in the historical short-pair counts therefore mean that no pair could be classified by distance. The number of short channels is unknown.
+
+## Channel status in the BIDS tables
+
+Run `python code/qc/mark_channels.py` from the dataset root after conversion.
+The script uses all 10 Hz samples. It flags channels with more than 50%
+identical adjacent pairs, more than 20% constant one-second windows, or
+more than 5% of samples at the same maximum or minimum. The window check
+uses complete, non-overlapping groups of ten samples. Missing values do
+not count as repeated or extreme values. The earlier summary in channels.json
+reports the adjacent-pair and extreme-value tests separately.
