@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+  - Added the BIDS directory layout to README.md and reconciled the source comparison with Zenodo in code/review/source/.
+  - Kept only the source paths and extension counts required by the converter in source_inventory.json and updated the reproduction script.
+
 1.0.18	2026-12-26
   - Stored repeated recommendations once in code/review/conv_validator.json while preserving each original occurrence and its location.
   - Standardized CHANGES bullet indentation. No recording or event data changed.

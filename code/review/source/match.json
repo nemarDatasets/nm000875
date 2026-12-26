@@ -1,0 +1,22 @@
+{
+  "source": "https://zenodo.org/records/20942415",
+  "main_study": {
+    "enrolled": 50,
+    "technical_exclusions": 1,
+    "recorded": 49,
+    "recordings": 105,
+    "raw_optodes": 18,
+    "analysis_optodes": 16,
+    "wavelengths_nm": [
+      730,
+      850
+    ],
+    "amplitude_channels": 36,
+    "ambient_series": 18
+  },
+  "validation_study": {
+    "participants": 24,
+    "included": false,
+    "reason": "Only block averages available for fNIRS"
+  }
+}

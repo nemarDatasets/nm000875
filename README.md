@@ -23,6 +23,10 @@ The study enrolled 50 people. A technical problem prevented recording for one pe
 | ses-part2 | Congruent, part 2 recorded separately | 7 |
 | ses-part3 | Erroneous, part 3 | 49 |
 
+## File layout
+
+Each `sub-*/ses-*/nirs/` directory contains a SNIRF recording, its JSON sidecar and tables for channels, optodes and events. The shared task-hri_events.json defines the marker codes. See code/review/source/MATCH.md for the comparison with the source record.
+
 ## Conversion and scope
 
 The conversion uses all 105 main-study .nir files and their Mark1 and Mark2 marker files. The original archive, session logs, derived .oxy haemoglobin data, channel mask, analysis scripts, behavioural data, hormone measurements and questionnaires remain at Zenodo. The separate 24-person validation study is excluded because its fNIRS spreadsheet contains block averages.
