@@ -1,0 +1,53 @@
+# Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction
+
+This BIDS-NIRS conversion contains the raw fNIRS light intensities and task markers from the main human-robot interaction study. The 105 SNIRF recordings cover 49 participants and total 48.2188 hours.
+
+## Source
+
+Topoglu et al. (2026), Zenodo, version 1. The full list of creators appears in dataset_description.json.
+
+- Dataset DOI https://doi.org/10.5281/zenodo.20942415
+- Source record https://zenodo.org/records/20942415
+- Associated article https://doi.org/10.1126/scirobotics.aec1762
+
+Please cite the dataset and the associated article. Zenodo licenses the dataset under Creative Commons Attribution 4.0 International (CC-BY-4.0). DataCite lists both the licence and a copyright notice. The authors granted permission to redistribute this copy under CC-BY-4.0. See LICENSE for the terms.
+
+## Participants and sessions
+
+The study enrolled 50 people. A technical problem prevented recording for one person, leaving 49 participant folders with data. Each row of participants.tsv represents one person. The task label `hri` means human-robot interaction.
+
+| Session | Robot condition | Recordings |
+| --- | --- | ---: |
+| ses-part12 | Congruent, parts 1 and 2 together | 42 |
+| ses-part1 | Congruent, part 1 recorded separately | 7 |
+| ses-part2 | Congruent, part 2 recorded separately | 7 |
+| ses-part3 | Erroneous, part 3 | 49 |
+
+## Conversion and scope
+
+The conversion uses all 105 main-study .nir files and their Mark1 and Mark2 marker files. The original archive, session logs, derived .oxy haemoglobin data, channel mask, analysis scripts, behavioural data, hormone measurements and questionnaires remain at Zenodo. The separate 24-person validation study is excluded because its fNIRS spreadsheet contains block averages.
+
+Each recording has 36 continuous-wave amplitude channels from an fNIR Devices 2000S Imager. COBI Studio recorded 18 optodes at 730 and 850 nm. The 16 optodes in the analysis spreadsheets describe a subset of those in the raw files. The converter assigns each optode a source and detector with the same index. These indices do not specify physical geometry. Missing positions appear as NaN in SNIRF and n/a in the optode tables. The channel tables use n/a for the unspecified intensity units.
+
+The median sample interval in the source tables was 0.1 seconds. The converter rebuilt the 10 Hz time axis from the sample counter without filtering or resampling the intensities. Missing samples appear as NaN. Auxiliary series retain relative source times and ambient light for each optode. The SNIRF measurement date and time fields contain `unknown`.
+
+## Events
+
+The SNIRF stimulus groups contain 15,979 rows. The 105 events tables contain 15,976 events after collapsing three repeated rows. The baseline spans the device baseline period. Mark1 records keyboard input and Mark2 records network messages from the robot control panel. Marker durations are unspecified.
+
+| Task | Animate robot start / end | Stationary robot start / end |
+| --- | --- | --- |
+| Island Survival | 77 / 80 | 109 / 112 |
+| Save the Art | 86 / 48 | 118 / 50 |
+
+These numbers are the suffixes of the Mark2 labels in task-hri_events.json. Other marker values retain their source codes.
+
+## Ethics
+
+Rothstein et al. (2022), Methods, Participants (https://doi.org/10.54941/ahfe1001829), describe the main experiment as follows.
+
+> Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). No participants reported a history of psychiatric disorder or a history of seizures, addictions, head injury, neurological dysfunction, or social phobia. Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board.
+
+## Code and quality checks
+
+See code/README for conversion instructions, code/processing/README for the analysis pipeline and code/qc/README for channel checks. The summary in derivatives/neuralreport/ covers all 105 recordings. The light-tier HTML report shows metadata and timelines for the first three participants.

@@ -8,7 +8,7 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "COBI Studio device baseline or marker code. Mark1 identifies manual keypresses and Mark2 identifies network markers from the robot control panel.",
     "Levels": {
       "Mark1_1": "meaning not stated in the source",
       "Mark1_2": "meaning not stated in the source",
@@ -73,7 +73,7 @@
       "Mark2_98": "meaning not stated in the source",
       "Mark2_99": "meaning not stated in the source",
       "Mark2_999": "meaning not stated in the source",
-      "baseline": "meaning not stated in the source"
+      "baseline": "COBI Studio baseline period from the first sample to the first sample after the baseline end marker."
     }
   },
   "value": {
