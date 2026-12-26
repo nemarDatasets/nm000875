@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset provides raw continuous-wave fNIRS light intensities and task markers from a human-robot interaction study. Fifty male participants were enrolled and 49 have recordings (one person could not be recorded because of a technical problem). Participants interacted with social robots in congruent and erroneous conditions, with recordings acquired using an fNIR Devices 2000S Imager. The study examines multi-level dynamics of brain, hormone, mind, and behavior, and this release is a BIDS-NIRS conversion of the public Zenodo data.",
-  "methods_description": "Recordings used an fNIR Devices 2000S Imager with 36 continuous-wave amplitude channels (18 optodes at 730 and 850 nm), acquired with COBI Studio at about 10 Hz. Participants completed the Island Survival and Save the Art tasks with animate or stationary robots across sessions (congruent parts 1-2, erroneous part 3). Keyboard (Mark1) and robot control panel network (Mark2) markers were recorded as events.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings and task markers from a human-robot interaction study of 49 male participants. Participants completed collaborative tasks (Island Survival, Save the Art) with a robot in congruent and erroneous behavior conditions across multiple sessions. The BIDS-NIRS conversion contains 105 SNIRF recordings totaling about 48 hours, supporting multilevel analyses of brain, hormone, mind, and behavior in social human-robot interaction.",
+  "methods_description": "fNIRS data were acquired with an fNIR Devices 2000S Imager (36 continuous-wave channels, 18 optodes, 730 and 850 nm) using COBI Studio at about 10 Hz. Task markers were recorded as Mark1 (keyboard input) and Mark2 (network messages from the robot control panel). Participants completed tasks with an animate or stationary robot in congruent and erroneous conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,25 +95,16 @@
       "term": "human-robot interaction"
     },
     {
-      "term": "social robots"
-    },
-    {
-      "term": "trust"
+      "term": "social interaction"
     },
     {
       "term": "hormones"
     },
     {
-      "term": "BIDS-NIRS"
-    },
-    {
       "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "robot errors"
-    },
-    {
-      "term": "social neuroscience"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -168,5 +159,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4f2de15d6afd2426f78fc72ba7a6d7df8a229c84b1e0b116c87aaa10b6f240ec"
+  "source_hash": "9037c11fecacd8339a351f17f4080ade97592b378d4b7ac4fc1cf561d51dddc0"
 }
