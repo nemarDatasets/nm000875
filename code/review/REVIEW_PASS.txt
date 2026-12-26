@@ -1,1 +1,1 @@
-2026-11-05T21:09:57Z goal300 convert lane review=<workdir>/fnirs-bids-20261104/goal300/convert/review/zenodo_20942414.md load=LOAD_OK
+2026-11-05T21:09:57Z Conversion review of the Zenodo release. Load check passed.

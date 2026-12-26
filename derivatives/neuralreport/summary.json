@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T14:28:30+00:00",
+  "generated_at": "2026-12-26T16:02:20+00:00",
   "dataset_id": "nm000875",
   "dataset_title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
   "modality": "fnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T142817Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T160211Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "7be92e4119206af4",
+      "cache_root": "be98ed42e753f2d7",
       "complete": true
     },
-    "generated_at": "2026-12-26T14:28:17+00:00",
-    "invocation_id": "d67aad8b4f484c9aa244cb4e2684df50",
+    "generated_at": "2026-12-26T16:02:11+00:00",
+    "invocation_id": "d778c19cbcb343f287eb598c8cd4a813",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003491342067718506,
-        "overview": 0.0010171681642532349,
-        "data_volume": 0.0024345368146896362,
-        "study_overview": 0.6333837509155273,
-        "sensor3d": 0.00023412704467773438,
-        "events": 0.018086671829223633,
-        "evoked": 5.736947059631348e-06,
-        "decoding": 2.6971101760864258e-06,
-        "drop_grid": 5.02169132232666e-06,
-        "encoding": 3.337860107421875e-06,
-        "connectivity": 4.366040229797363e-06,
-        "config": 0.008459404110908508,
-        "runtime": 0.00020112097263336182
+        "verdict": 0.00033117830753326416,
+        "overview": 0.001015007495880127,
+        "data_volume": 0.0023476332426071167,
+        "study_overview": 0.49435286223888397,
+        "sensor3d": 0.0002742260694503784,
+        "events": 0.0201759934425354,
+        "evoked": 6.407499313354492e-06,
+        "decoding": 2.652406692504883e-06,
+        "drop_grid": 4.604458808898926e-06,
+        "encoding": 3.4123659133911133e-06,
+        "connectivity": 3.889203071594238e-06,
+        "config": 0.008311018347740173,
+        "runtime": 0.00020679831504821777
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-26T14:28:17+00:00",
+      "recorded_at": "2026-12-26T16:02:11+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 4.3760470151901245,
-      "accounted_s": 4.135976657271385,
-      "overhead_s": 0.24007035791873932,
+      "total_s": 1.4281720668077469,
+      "accounted_s": 1.2059345692396164,
+      "overhead_s": 0.2222374975681305,
       "phases": {
-        "events loading (Study.run)": 1.4161576330661774,
-        "events url map": 1.978725627064705,
-        "figures build": 0.0019343793392181396,
-        "verdict": 0.0005653947591781616,
-        "report + figures": 0.7385936230421066
+        "events loading (Study.run)": 0.5460754334926605,
+        "events url map": 0.05865544080734253,
+        "figures build": 0.0016182512044906616,
+        "verdict": 0.0006285309791564941,
+        "report + figures": 0.5989569127559662
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T142817Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T160211Z_validation.single.html"
   },
   "failures": []
 }

@@ -5,7 +5,7 @@
   "C": {
    "base": "0480d6ec28ce1350164ad3892b1ced11454c51c8",
    "json_sha256": "4f8564f8eae9b6542bb602fc94b508e2b85e63668ea747910528dbffc1d809b5",
-   "path": "<workdir>/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000875.json",
+   "path": "Historical marker annotation input (not distributed)",
    "ready_sha256": "29174040f50eae8615fbb95a3f50cfabcd5ff35997910de3cf6b802e1f5c059d"
   }
  },
@@ -65,20 +65,20 @@
     },
     {
      "code": "Mark2_77",
-     "quote": "trial_type Mark2_<value> = network markers 'sent from the robot control panel to the data collection computer'",
+     "quote": "Mark1 records keyboard input and Mark2 records network messages from the robot control panel.",
      "source": "README.md"
     },
     {
      "code": "*",
      "finding": "round 1: 8 code(s) with a stated meaning, unmapped 55.",
      "quote": "",
-     "source": "C/levels/nm000875.json (wave C round 1, READY; snapshot C/c2/r1_snapshot)"
+     "source": "task-hri_events.json"
     },
     {
      "code": "*",
      "finding": "event_codes status partial; mapped 8; papers: 10.1126/scirobotics.aec1762 (not_accessible); 10.5281/zenodo.20942415 (deposit_txt)",
      "quote": "",
-     "source": "audit317/paper_montage_1111/evidence/nm000875.json (paper round, miner D)"
+     "source": "https://zenodo.org/records/20942415"
     }
    ],
    "existing_differs": 0,
@@ -155,6 +155,6 @@
    ]
   }
  },
- "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
- "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+ "rule": "Added trial_type Levels to task-hri_events.json. The source record defines eight decision-block codes.",
+ "written_by": "fnirs_bids.track2_dce build-dce"
 }

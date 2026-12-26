@@ -24,7 +24,7 @@
     {
       "Name": "fnirs_bids converter (code/conversion/scripts/fnirs_bids)",
       "Version": "4da815b976",
-      "CodeURL": "https://github.com/nemarDatasets/nm000875/tree/main/code",
+      "CodeURL": "https://github.com/nemarDatasets/nm000875/tree/main/code/conversion/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -39,7 +39,7 @@
   "Funding": [
     "United States Air Force Office of Scientific Research, FA9550-18-1-0455"
   ],
-  "Version": "1.0.20",
+  "Version": "1.0.0",
   "EthicsApprovals": [
     "Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). No participants reported a history of psychiatric disorder or a history of seizures, addictions, head injury, neurological dysfunction, or social phobia. Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board."
   ]
