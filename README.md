@@ -10,11 +10,11 @@ Topoglu et al. (2026), Zenodo, version 1. The full list of creators appears in d
 - Source record https://zenodo.org/records/20942415
 - Associated article https://doi.org/10.1126/scirobotics.aec1762
 
-Please cite the dataset and the associated article. Zenodo licenses the dataset under Creative Commons Attribution 4.0 International (CC-BY-4.0). DataCite lists both the licence and a copyright notice. The authors granted permission to redistribute this copy under CC-BY-4.0. See LICENSE for the terms.
+Please cite the dataset and the associated article. Zenodo licenses the dataset under Creative Commons Attribution 4.0 International (CC-BY-4.0). DataCite lists both the licence and a copyright notice. The authors granted permission to redistribute this copy under CC-BY-4.0. Evidence of that permission was forwarded to NEMAR support. See LICENSE for the terms.
 
 ## Participants and sessions
 
-The study enrolled 50 people. A technical problem prevented recording for one person, leaving 49 participant folders with data. Each row of participants.tsv represents one person. The task label `hri` means human-robot interaction.
+The study enrolled 50 people. A technical problem prevented recording for one person, leaving 49 participant folders with data. Each row of participants.tsv represents one person. The only column, `participant_id`, uses the study code from the Zenodo release with the BIDS prefix `sub-`. The task label `hri` means human-robot interaction.
 
 | Session | Robot condition | Recordings |
 | --- | --- | ---: |
@@ -25,13 +25,17 @@ The study enrolled 50 people. A technical problem prevented recording for one pe
 
 ## File layout
 
-Each `sub-*/ses-*/nirs/` directory contains a SNIRF recording, its JSON sidecar and tables for channels, optodes and events. The shared task-hri_events.json defines the marker codes. See code/review/source/MATCH.md for the comparison with the source record.
+Each `sub-*/ses-*/nirs/` directory contains a SNIRF recording, its JSON sidecar, a coordinate system JSON file and tables for channels, optodes and events. The shared task-hri_events.json defines the marker codes. See code/review/source/MATCH.md for the comparison with the source record.
+
+### Earlier files in Git history
+
+The current tree contains 105 SNIRF files. Earlier commits retain 105 previous SNIRF objects, the original ZIP archive and three channel plots. An earlier two-column subject table repeated the same study code in both columns for all 49 rows. It did not link different identifiers. The current tree omits that table, the ZIP and the plots.
 
 ## Conversion and scope
 
 The conversion uses all 105 main-study .nir files and their Mark1 and Mark2 marker files. The original archive, session logs, derived .oxy haemoglobin data, channel mask, analysis scripts, behavioural data, hormone measurements and questionnaires remain at Zenodo. The separate 24-person validation study is excluded because its fNIRS spreadsheet contains block averages.
 
-Each recording has 36 continuous-wave amplitude channels from an fNIR Devices 2000S Imager. COBI Studio recorded 18 optodes at 730 and 850 nm. The 16 optodes in the analysis spreadsheets describe a subset of those in the raw files. The converter assigns each optode a source and detector with the same index. These indices do not specify physical geometry. Missing positions appear as NaN in SNIRF and n/a in the optode tables. The channel tables use n/a for the unspecified intensity units.
+Each recording has 36 continuous-wave amplitude channels from an fNIR Devices 2000S Imager. COBI Studio recorded 18 optodes at 730 and 850 nm. The 16 optodes in the analysis spreadsheets describe a subset of those in the raw files. The converter assigns each optode a source and detector with the same index. These indices do not specify physical geometry. Missing positions appear as NaN in SNIRF and n/a in the optode tables. Source–detector distances and short-channel status cannot be determined from these files. The channel tables use n/a for the unspecified intensity units.
 
 The median sample interval in the source tables was 0.1 seconds. The converter rebuilt the 10 Hz time axis from the sample counter without filtering or resampling the intensities. Missing samples appear as NaN. Auxiliary series retain relative source times and ambient light for each optode. The SNIRF measurement date and time fields contain `unknown`.
 

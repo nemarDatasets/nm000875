@@ -21,52 +21,52 @@
     {
      "code": "Mark2_77",
      "quote": "In the Mark2.mrk file, the markers that signify the start and end times of the decision-making blocks are as follows:",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_77",
      "quote": "77 and 80: start and end (respectively) of the Island Survival Task (for participants who interacted with the Animate robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_80",
      "quote": "77 and 80: start and end (respectively) of the Island Survival Task (for participants who interacted with the Animate robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_86",
      "quote": "86 and 48: start and end (respectively)of Save the Art Task (for participants who interacted with the Animate robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_48",
      "quote": "86 and 48: start and end (respectively)of Save the Art Task (for participants who interacted with the Animate robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_109",
      "quote": "109 and 112: start and end (respectively) of Island Survival Task (for participants that interacted with the Stationary robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_112",
      "quote": "109 and 112: start and end (respectively) of Island Survival Task (for participants that interacted with the Stationary robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_118",
      "quote": "118 and 50: start and end (respectively) of Save the Art Task (for participants who interacted with the Stationary robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_50",
      "quote": "118 and 50: start and end (respectively) of Save the Art Task (for participants who interacted with the Stationary robot)",
-     "source": "sourcedata/paper/10.5281_zenodo.20942415.txt"
+     "source": "https://zenodo.org/records/20942415"
     },
     {
      "code": "Mark2_77",
      "quote": "trial_type Mark2_<value> = network markers 'sent from the robot control panel to the data collection computer'",
-     "source": "README"
+     "source": "README.md"
     },
     {
      "code": "*",

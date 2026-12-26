@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label; the study code used in the source release (M100-M149), with the sub- prefix"
+    "Description": "Unique BIDS label for one participant, formed by adding the sub- prefix to the study code in the Zenodo release."
   }
 }

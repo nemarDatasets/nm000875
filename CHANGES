@@ -1,3 +1,8 @@
+1.0.20	2026-12-26
+  - Documented the CC-BY-4.0 permission forwarded to NEMAR and distinguished the current files from earlier recordings, the original archive, plots and a redundant subject table in Git history.
+  - Clarified participant labels in participants.json and explained why missing optode positions prevent short-channel classification in code/qc/README.
+  - Updated marker references in code/track2/wave_dce.json to point to the Zenodo record and README.md. Recordings and events are unchanged.
+
 1.0.19	2026-12-26
   - Added the BIDS directory layout to README.md and reconciled the source comparison with Zenodo in code/review/source/.
   - Kept only the source paths and extension counts required by the converter in source_inventory.json and updated the reproduction script.

@@ -12,8 +12,13 @@
 
 - Channels per recording: {"36": 105}; subjects 49; recordings per subject {"2": 42, "3": 7}.
 - Sources used {"18": 105}, detectors used {"18": 105}, S-D pairs {"18": 105}, wavelengths {"730,850": 105}.
-- Channel types: {"raw": 3780}; short channels (pairs per recording): {"0": 105} ({"3D distance < 15 mm": 105}).
+- Channel types: {"raw": 3780}.
 - Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
 - Signal: {"n_channels_total": 3780, "pct_channels_flat_gt50": 1.905, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.026, "sci_median_of_recordings": 0.9563, "cardiac_frac_median_of_recordings": 0.090456}.
 - Outliers: 2 recordings, 1 subjects (robust z beyond 3.5 on SCI, cardiac power or signal SD; >20% flat/NaN/saturated channels).
 - cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only).
+
+
+## Interpreting the distance check
+
+The original distance check counted pairs with a separation greater than zero and below 15 mm. The source recordings lack optode coordinates. The zeros in the historical short-pair counts therefore mean that no pair could be classified by distance. The number of short channels is unknown.
