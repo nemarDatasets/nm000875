@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings and task markers from a human-robot interaction study of 49 male participants. Participants completed collaborative tasks (Island Survival, Save the Art) with a robot in congruent and erroneous behavior conditions across multiple sessions. The BIDS-NIRS conversion contains 105 SNIRF recordings totaling about 48 hours, supporting multilevel analyses of brain, hormone, mind, and behavior in social human-robot interaction.",
-  "methods_description": "fNIRS data were acquired with an fNIR Devices 2000S Imager (36 continuous-wave channels, 18 optodes, 730 and 850 nm) using COBI Studio at about 10 Hz. Task markers were recorded as Mark1 (keyboard input) and Mark2 (network messages from the robot control panel). Participants completed tasks with an animate or stationary robot in congruent and erroneous conditions.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings and task markers from a human-robot interaction study in which 49 male participants interacted with social robots under congruent and erroneous behavior conditions. The BIDS-NIRS conversion contains 105 SNIRF recordings (about 48 hours) from an fNIR Devices 2000S imager with 36 continuous-wave channels at 730 and 850 nm. The associated study examines multilevel dynamics of brain, hormones, mind, and behavior in social human-robot interaction.",
+  "methods_description": "fNIRS data were recorded with an fNIR Devices 2000S Imager (COBI Studio, 18 optodes, 730 and 850 nm, 10 Hz) during human-robot interaction tasks (Island Survival and Save the Art) with animate or stationary robots. Keyboard (Mark1) and robot control panel network (Mark2) markers were recorded as events. Sessions covered congruent robot behavior (parts 1 and 2) and erroneous robot behavior (part 3).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,16 +95,16 @@
       "term": "human-robot interaction"
     },
     {
-      "term": "social interaction"
+      "term": "social robots"
+    },
+    {
+      "term": "trust"
     },
     {
       "term": "hormones"
     },
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -159,5 +159,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9037c11fecacd8339a351f17f4080ade97592b378d4b7ac4fc1cf561d51dddc0"
+  "source_hash": "a88ab09c08c3a7b01c8015dc76036461504b4d4a8aa5b887a7e90a85475db187"
 }
