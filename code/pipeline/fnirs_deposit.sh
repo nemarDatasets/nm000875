@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (Bruno 4 Nov 21:33 UTC:
+# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (campaign note 4 Nov 21:33 UTC:
 # convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6/work/<ID>
 # (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104/work/<ID>), no conversion step (the tree was converted,
 # gated and reviewed before; requires R6/work/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
@@ -57,7 +57,7 @@ say "START $ID (fnirs_deposit) up=$UP"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (Bruno 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (campaign note 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
 [ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
@@ -71,8 +71,8 @@ source $H/laneM_env.sh >/dev/null 2>&1
 laneM_setup_home
 export PATH="<home>/bin:<home>/bin/bun/bin:$PATH"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
-# the pod mounts only .../sdp190/bpinto: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); bpinto rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='/voyager/ceph/groups/sdp190';b=g+'/bpinto'
+# the pod mounts only the user directory: group quota 219,902,325,555,200 B (login-node xattr of group, 2026-10-22); user rbytes = group rbytes
+quota_free(){ $PY -c "import os;g=os.environ['GROUP_ROOT'];b=os.environ['USER_ROOT']
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
 print(q-u)"; }
@@ -159,7 +159,7 @@ say "dupcheck fuzzy search ids (names do not contain the terms; not blocking): $
 say "dupcheck: $(grep -o 'API_LIST_N [0-9]*' $DUP) workdir_hits=$(grep -c WORKDIR_HIT $DUP) api='${HITS}' search='${SHITS}' reviewed='${REV}'"
 NLS=$(grep -o 'API_LIST_N [0-9]*' $DUP | awk '{print $2}'); [ "${NLS:-0}" -ge 300 ] || hold "NEMAR API listing failed or short (n=${NLS:-none})"
 # dep1024d(from c): cached PRIVATE inventory (work/dep1023e/privinv: private_inventory.json + dd/<nm>.{json,README}); no GitHub calls
-# dep1025a: + work/dep1025a/privinv_new = dataset_description/README of the 13 private repos created after that cache (nm000601-nm000614, fetched 25 Oct 03:4xZ)
+# dep1025a: + work/dep1025a/privinv_new = dataset_description/README of the 13 private repos created after that cache (<nemar-id>-<nemar-id>, fetched 25 Oct 03:4xZ)
 PIV=$ROOT/work/dep1023e/privinv
 for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT/work/dep1025a/privinv_new/* $ROOT/work/dep1027lit/privinv_new/* $ROOT/work/dep1027herff/privinv_new/* 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
 PIH=$(grep PRIVINV_HIT $DUP | grep -oE "nm0[0-9]{5}" | sort -u | grep -v -E "^(${REV}none)$" | tr '\n' ' ')
@@ -267,7 +267,7 @@ say "DEP_DONE $NM $HEAD"
 EV=$R6/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }
 
-# enrich lane (Bruno 5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
+# enrich lane (campaign note 5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
 # code, review, gate), sourcedata/paper/ (OA PDF when the licence allows it) and code/qc/ (unit + channel checks) as version
 # 1.0.1, with all enrich gates (post_deposit_enrich.sh -> qc, paper, enrich_one.sh). NO_ENRICH=1 skips it.
 if [ "${NO_ENRICH:-0}" != 1 ] && [ -s $R6/enrich/CURRENT_SNAP ]; then

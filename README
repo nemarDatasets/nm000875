@@ -17,13 +17,13 @@ Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A.
 - Creators (repository metadata): Topoglu, Yigit; Krueger, Frank; Joshi, Shawn; Rothstein, Nina; Franke, Adrian A.; Li, Xingnan; Gratch, Jonathan; de Visser, Ewart J.; Ayaz, Hasan
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0
-- Associated paper: doi:10.1126/scirobotics.aec1762 [dataset config (reviewed)]
+- Associated paper: doi:10.1126/scirobotics.aec1762
 
 
 ## Licence and ethics status
 
 - Licence: the Zenodo record and its DataCite metadata state CC-BY-4.0. The DataCite metadata also carries a "Copyright (C) 2026" entry with an In Copyright rights statement.
-- Ethics approvals recorded in dataset_description.json: Drexel University Institutional Review Board; written informed consent obtained from all 50 participants. Quoted from the open-access companion paper for this exact 50-participant Pepper HRI cohort, Rothstein, de Visser, Topoglu, Joshi, Kounios, Kruger, & Ayaz (2022), AHFE International, doi:10.54941/ahfe1001829, pp. 142-143: "Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). ... Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board.".
+- Ethics: approval by the Drexel University Institutional Review Board and written consent are quoted in the Ethics section below and in dataset_description.json.
 
 
 ## At a glance
@@ -33,12 +33,10 @@ Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A.
 ## Contents of this copy
 
 - Recordings converted: 105 of 105 selected (table files in the release); subjects: 49; total duration: 48.219 h.
-- fNIRS recording files found by the census, by format: {}. Only the table files were converted.
-- 105 files were selected from the archive's own member list, because the census inventory lists at most 3000 entries of this release.
-- Other files in the release, not converted (file type: count, from the census inventory): {'log': 105, 'oxy': 105, 'xlsx': 19, 'r': 6, 'sav': 2, 'sps': 2, 'fss': 2, 'mat': 1, '': 1}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count): {'log': 105, 'oxy': 105, 'xlsx': 19, 'r': 6, 'sav': 2, 'sps': 2, 'fss': 2, 'mat': 1, no extension: 1}. They stay available from the source repository.
 - Converted: the raw light-intensity .nir file of each of the 105 recordings, with its _Mark1/_Mark2 marker files. Not converted: the .oxy files (HbO/HbR computed by COBI Studio from the same light data with the modified Beer-Lambert law and a global baseline; derived), the .log session logs (free-text notes, not copied), the channel mask file of one M113 recording (a preprocessing choice), the fNIRSoft .fss preprocessing scripts, the behavioral, oxytocin, questionnaire, mediation, validation-study, sensitivity and power-analysis spreadsheets and scripts (no fNIRS time series; the validation study has only block-averaged HbO in a spreadsheet).
 - Tasks (BIDS task labels): hri.
-- Device (census): fNIR Devices Model 2000S Imager (COBI Studio Modern).
+- Device: fNIR Devices Model 2000S Imager (COBI Studio Modern).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3780}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
 ## Participants
@@ -50,7 +48,7 @@ Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A.
 ## Conversion
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The .nir files hold 18 optodes (header 'Model 2000S Imager, Port 1, HD, 18 optodes'), each with a 730 nm, an ambient and an 850 nm light column; the probe geometry is not in the release, so source/detector indices are the optode numbers (S<k>_D<k>); no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###.
+- Subject labels: the study codes of the release (M100-M149) are kept as the BIDS subject labels.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: COBI Studio Modern .nir (fNIR Devices) text recording: raw light intensity per optode at 730 and 850 nm written as CW amplitude (detector counts, unit not stated); the ambient-light column of each optode is kept as SNIRF aux ambient_optode<k>; source/detector = optode number (probe geometry not in the release); events: every row of the _Mark1.mrk (keyboard) and _Mark2.mrk (network, robot control panel) files -> trial_type Mark<k>_<value>, onset = marker time (same time origin as the .nir), duration not stated; the device baseline period (-2 Baseline Started .. -4 Baseline end) -> baseline; missing samples: where the .nir sample counter skips samples, those rows are NaN (aux source_time NaN) so the time vector stays regular; time vector rebuilt from the sample counter of the .nir file (one sample per 0.1 s); the release time column (a few ms of jitter) is kept as SNIRF aux source_time.
 
@@ -61,7 +59,7 @@ Acquisition facts that the recording files do not state, with where each value c
 | Fact | Value | Source | Quote | Confidence |
 |---|---|---|---|---|
 | Wavelengths (nm) | 730.0, 850.0 | release README.txt (zip Dataset-Multimodal-HRI/README.txt) and Zenodo record 20942415 description, item 1b | Every three columns after the first column represent the light intensity values for one optode in the order of 730nm light, Ambient light, and 850nm light (for Optode 1, it's columns 2-4, for Optode 2, it's columns 5-7...) | stated |
-| Sampling frequency (Hz) | 10.0 | all 105 .nir files (goal300 inspection Job g3c-w4-insp3): median step of the release time column 0.100 s; last column = sample counter rising by 100 per row | median time step 0.1 s in 105/105 files; counter step 100 in all rows except 99/101 alternation (3 participants) and one step of 300 in each of the two M134 files | derived-from-data |
+| Sampling frequency (Hz) | 10.0 | all 105 .nir files: median step of the release time column 0.100 s; last column = sample counter rising by 100 per row | median time step 0.1 s in 105/105 files; counter step 100 in all rows except 99/101 alternation (3 participants) and one step of 300 in each of the two M134 files | derived-from-data |
 | Device | fNIR Devices fNIR Imager Model 2000S, recorded with COBI Studio Modern | every .nir/.oxy header and session .log of the release; README.txt item 1b | Data Source: Device 1, Model 2000S Imager, Port 1, HD, 18 optodes / COBI Studio Modern Light Data File 1.0.7159.18824 / 'recorded by COBI Studio Modern v1.2 (Ayaz et al., 2011)' | stated |
 | Channel kinds | raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) at 730 and 850 nm ... | release README.txt item 1b | .nir file contains the raw light intensity data that were recorded by COBI Studio Modern v1.2 | stated |
 | Channel layout | 18 optodes per recording; optode k -> S<k>_D<k>; probe geometry not in the re... | .nir header (105 files) and the release spreadsheets (Fig5ModeratedMediation.xlsx columns, README item 4) | Model 2000S Imager, Port 1, HD, 18 optodes / LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4. LMPFC ... Optodes 5-8. RMPFC ... Optodes 9-12. RDLPFC ... Optodes 13-16. | stated |
@@ -86,30 +84,21 @@ Acquisition facts that the recording files do not state, with where each value c
 - probe geometry (source and detector positions of the 18 optodes) is not in the release: each optode is written as S<k>_D<k>; the release spreadsheets name optodes 1-16 by region (left dorsolateral PFC = optodes 1-4, left medial = 5-8, right medial = 9-12, right dorsolateral = 13-16); optodes 17-18 are not described.
 - participant demographics are not in the release files converted here.
 
-## Code and quality checks (version 1.0.1)
+## Code and quality checks
 
-- code/: the conversion code and inputs used for this copy, run.sh to rerun it on a downloaded copy of the release, review and gate reports.
+- code/: the conversion code and inputs used for this copy, conversion/run.sh to rerun it on a downloaded copy of the release, and the conversion check reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 
-## Paper and verification
-
-- Repository record: Topoglu, Yigit (first author) (2026). Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction. https://doi.org/10.5281/zenodo.20942415
-- Association with this dataset: no-paper (data statement: Zenodo record 10.5281/zenodo.20942415 (raw fNIRS, oxytocin, behaviour, questionnaires of the multimodal HRI study); the Science Robotics paper ( [...]; N: 50 participants with raw fNIRS (one with technical issues); 24 in a validation study / deposit 49 sub-* folders, 105 sessions; task: face-to-face decision-making with a humanoid robot (Island Survival, Save the Art) / deposit TaskName hri; device: raw light intensity at 730/850 nm + ambient per optode (fNIR Devices / COBI) / deposit fNIR Devices 2000S Imager; 18 optodes; 730/850; 10 Hz; authors: Topoglu Y., ..., Ayaz H. / deposit same nine authors).
-- Checked against this deposit at commit 7171e4b6f2e7 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (1): device.wavelengths_nm (730, 850).
-- Filled in from the repository record (0): no BIDS metadata field.
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): placement.regions (left dorsolateral PFC, left medial PFC, right medial PFC, right dorsolateral PFC).
-- Disagrees (2): placement.n_channels: deposit 18, repository record 16; participants.n: deposit 49, repository record 50. The data were kept; see Known issues.
-
 ## Known issues
 
-- Paper/report check, placement.n_channels: the repository record states 16 (doi:10.5281/zenodo.20942415, record > description (Abstract), paragraph 30); the deposited data show 18 (match note: 16 'optodes' (fNIR Devices channel naming) in the averaged spreadsheets; the raw files hold 18). The data were kept as released (raw data are the reference).
-- Paper/report check, participants.n: the repository record states 50 (doi:10.5281/zenodo.20942415, record > description (Abstract), paragraph 7); the deposited data show 49 (match note: main study; the release notes technical issues for one participant (deposit 49)). The data were kept as released (raw data are the reference).
+- Optode count: the Zenodo record describes 16 optodes in the averaged spreadsheets; the raw .nir files hold 18. All 18 were kept.
+- Participant count: the study enrolled 50 participants (M100-M149). The Zenodo record says M101 had technical issues that prevented recording and was excluded, so 49 participants have fNIRS recordings.
 
 ## Ethics
 
-Approved by the **Drexel University Institutional Review Board**; written informed consent was obtained from all 50 participants prior to the experiment. Quoted verbatim from the companion open-access paper describing this exact 50-male Pepper HRI cohort (`M100–M149`, Desert Island / Save the Art tasks), Rothstein, de Visser, Topoglu, Joshi, Kounios, Kruger, & Ayaz (2022), *AHFE International* (https://doi.org/10.54941/ahfe1001829, pp. 142–143, Methods — Participants): "Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). No participants reported a history of psychiatric disorder or a history of seizures, addictions, head injury, neurological dysfunction, or social phobia. Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board."
+The companion paper on this 50-participant social-robot experiment, Rothstein, de Visser, Topoglu, Joshi, Kounios, Kruger, & Ayaz (2022), AHFE International (https://doi.org/10.54941/ahfe1001829, Methods, Participants), states: "Participants were 50 right-handed, males between the ages of 18 and 40 (M= 22.54, SD= 5.56). No participants reported a history of psychiatric disorder or a history of seizures, addictions, head injury, neurological dysfunction, or social phobia. Prior to experiment, each participant gave written consent that was approved by the Drexel University Institutional Review Board."
+
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 105 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

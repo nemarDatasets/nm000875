@@ -1,4 +1,4 @@
-# Quality checks of this copy (enrich lane, qc.py)
+# Quality checks of this copy (qc.py)
 
 ## Units (units.json)
 
@@ -8,7 +8,7 @@
 - Events: 15976 events in 105 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"36": 105}; subjects 49; recordings per subject {"2": 42, "3": 7}.
 - Sources used {"18": 105}, detectors used {"18": 105}, S-D pairs {"18": 105}, wavelengths {"730,850": 105}.

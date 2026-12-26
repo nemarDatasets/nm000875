@@ -1,3 +1,11 @@
+1.0.16 2026-12-26
+	- dataset_description.json: EthicsApprovals holds the full, unshortened passage from the companion paper.
+	- README: participant and optode counts explained; internal processing notes and a truncated verification paragraph removed; ethics quote given once.
+	- participants.json: participant_id description matches the labels used here.
+	- code/: private dataset identifiers, personal names and local file-system paths removed from script comments and text.
+	- LICENSE: official CC-BY-4.0 text.
+	- derivatives/neuralreport/: placeholder report replaced by a report computed from the recordings. No recording changed.
+
 1.0.15 2026-12-25
 	- README: removed statements about files under sourcedata/, which are not part of this copy; licence statement updated.
 	- code/: removed local file-system paths and contact emails. No data file changed.
