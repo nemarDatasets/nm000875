@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the prefrontal cortex from 49 male participants during social interaction with a robot, converted to BIDS-NIRS (SNIRF). Parts 1 and 2 were recorded during interaction with a Congruent robot and Part 3 during interaction with an Erroneous robot. The study examines multi-level dynamics linking brain activity, hormones (oxytocin), mind, and behavior in human-robot interaction. The release contains raw continuous-wave light intensity at 730 and 850 nm from 18 optodes, with event markers.",
-  "methods_description": "Data were recorded with an fNIR Devices Model 2000S Imager (18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio Modern. Participants were right-handed males aged 18-40 who interacted with a Congruent robot (Parts 1 and 2) and an Erroneous robot (Part 3). Raw light-intensity .nir files and marker files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset provides raw continuous-wave fNIRS light intensities and task markers from a human-robot interaction study. Fifty male participants were enrolled and 49 have recordings (one person could not be recorded because of a technical problem). Participants interacted with social robots in congruent and erroneous conditions, with recordings acquired using an fNIR Devices 2000S Imager. The study examines multi-level dynamics of brain, hormone, mind, and behavior, and this release is a BIDS-NIRS conversion of the public Zenodo data.",
+  "methods_description": "Recordings used an fNIR Devices 2000S Imager with 36 continuous-wave amplitude channels (18 optodes at 730 and 850 nm), acquired with COBI Studio at about 10 Hz. Participants completed the Island Survival and Save the Art tasks with animate or stationary robots across sessions (congruent parts 1-2, erroneous part 3). Keyboard (Mark1) and robot control panel network (Mark2) markers were recorded as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,16 +95,25 @@
       "term": "human-robot interaction"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "oxytocin"
+      "term": "social robots"
     },
     {
       "term": "trust"
     },
     {
-      "term": "social robots"
+      "term": "hormones"
+    },
+    {
+      "term": "BIDS-NIRS"
+    },
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "robot errors"
+    },
+    {
+      "term": "social neuroscience"
     }
   ],
   "related_identifiers": [
@@ -127,11 +136,6 @@
       "identifier": "https://nemar.org/dataset/nm000875",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.3791/3443",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "10.54941/ahfe1001829",
@@ -164,5 +168,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "923ca9cedc688cfa651a70410b9fbc33afe168ca1d17d08f267a264cf29154d1"
+  "source_hash": "4f2de15d6afd2426f78fc72ba7a6d7df8a229c84b1e0b116c87aaa10b6f240ec"
 }
