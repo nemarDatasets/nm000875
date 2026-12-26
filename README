@@ -28,7 +28,7 @@ Topoglu, Yigit, Krueger, Frank, Joshi, Shawn, Rothstein, Nina, Franke, Adrian A.
 
 ## At a glance
 
-- 49 participant(s); 105 SNIRF recording(s); task(s): hri; device (sidecar): fNIR Devices 2000S Imager; sampling 10.0 Hz (details in Conversion below).
+- 49 participants; 105 SNIRF recordings; 36 channels per recording (18 optodes at 2 wavelengths); task: hri; device (sidecar): fNIR Devices 2000S Imager; sampling 10.0 Hz (details in Conversion below).
 
 ## Contents of this copy
 
@@ -61,8 +61,8 @@ Acquisition facts that the recording files do not state, with where each value c
 | Wavelengths (nm) | 730.0, 850.0 | release README.txt (zip Dataset-Multimodal-HRI/README.txt) and Zenodo record 20942415 description, item 1b | Every three columns after the first column represent the light intensity values for one optode in the order of 730nm light, Ambient light, and 850nm light (for Optode 1, it's columns 2-4, for Optode 2, it's columns 5-7...) | stated |
 | Sampling frequency (Hz) | 10.0 | all 105 .nir files: median step of the release time column 0.100 s; last column = sample counter rising by 100 per row | median time step 0.1 s in 105/105 files; counter step 100 in all rows except 99/101 alternation (3 participants) and one step of 300 in each of the two M134 files | derived-from-data |
 | Device | fNIR Devices fNIR Imager Model 2000S, recorded with COBI Studio Modern | every .nir/.oxy header and session .log of the release; README.txt item 1b | Data Source: Device 1, Model 2000S Imager, Port 1, HD, 18 optodes / COBI Studio Modern Light Data File 1.0.7159.18824 / 'recorded by COBI Studio Modern v1.2 (Ayaz et al., 2011)' | stated |
-| Channel kinds | raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) at 730 and 850 nm ... | release README.txt item 1b | .nir file contains the raw light intensity data that were recorded by COBI Studio Modern v1.2 | stated |
-| Channel layout | 18 optodes per recording; optode k -> S<k>_D<k>; probe geometry not in the re... | .nir header (105 files) and the release spreadsheets (Fig5ModeratedMediation.xlsx columns, README item 4) | Model 2000S Imager, Port 1, HD, 18 optodes / LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4. LMPFC ... Optodes 5-8. RMPFC ... Optodes 9-12. RDLPFC ... Optodes 13-16. | stated |
+| Channel kinds | raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) at 730 and 850 nm per optode; ambient light per optode kept as SNIRF aux | release README.txt item 1b | .nir file contains the raw light intensity data that were recorded by COBI Studio Modern v1.2 | stated |
+| Channel layout | 18 optodes per recording; optode k -> S<k>_D<k>; probe geometry not in the release | .nir header (105 files) and the release spreadsheets (Fig5ModeratedMediation.xlsx columns, README item 4) | Model 2000S Imager, Port 1, HD, 18 optodes / LDLPFC: Left dorsolateral PFC activity, calculated by the average of Optodes 1-4. LMPFC ... Optodes 5-8. RMPFC ... Optodes 9-12. RDLPFC ... Optodes 13-16. | stated |
 
 - Flag: Sampling frequency (Hz) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
 - Sampling frequency (Hz): the release does not state the rate; the time vector is rebuilt from the counter at 10 Hz and the release time column is kept as SNIRF aux source_time; where the counter skips samples (M134, 2 samples per file) the rows are NaN

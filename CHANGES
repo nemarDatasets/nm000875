@@ -5,6 +5,7 @@
 	- code/: private dataset identifiers, personal names and local file-system paths removed from script comments and text.
 	- LICENSE: official CC-BY-4.0 text.
 	- derivatives/neuralreport/: placeholder report replaced by a report computed from the recordings. No recording changed.
+	- *_nirs.json: the repeated FactsProvenance block removed; the same facts are in the README data provenance table.
 
 1.0.15 2026-12-25
 	- README: removed statements about files under sourcedata/, which are not part of this copy; licence statement updated.
@@ -20,8 +21,8 @@
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13 2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
+  - README: the mapping from source codes to BIDS labels is stated to be with the source files (it said the mapping was not included).
+  - Source-file notes: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
@@ -51,22 +52,22 @@
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.4
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - Track 2 wave DCE enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
   - 1 events.json file(s): Levels of the "trial_type" column added (64 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.3
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - Track 2 enrichment (2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5281/zenodo.20942415).
 
 1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 7171e4b6f2e7; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.5281_zenodo.20942415.txt, LICENSE.txt (CC-BY).
+  - Paper/report match (2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 7171e4b6f2e7; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Source paper files added: 10.5281_zenodo.20942415.txt, LICENSE.txt (CC-BY).
   - README Known issues: 2 disagreement(s) between the repository record and the data recorded; the data were kept.
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (3 files, 323,511,093 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (3 files, 323,511,093 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes.
   - code/ added: converter snapshot 4da815b976, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
