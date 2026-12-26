@@ -1,20 +1,24 @@
+1.0.18	2026-12-26
+  - Stored repeated recommendations once in code/review/conv_validator.json while preserving each original occurrence and its location.
+  - Standardized CHANGES bullet indentation. No recording or event data changed.
+
 1.0.17	2026-12-26
-	- Clarified the authors’ CC-BY-4.0 permission and the scope of the fNIRS conversion from Zenodo release 10.5281/zenodo.20942415 in README.md.
-	- Reconciled session and event counts, documented the device baseline in task-hri_events.json and clarified the converter provenance in code/README.
-	- Regenerated NeuralReport for all 105 recordings. Recording files are unchanged.
+  - Clarified the authors’ CC-BY-4.0 permission and the scope of the fNIRS conversion from Zenodo release 10.5281/zenodo.20942415 in README.md.
+  - Reconciled session and event counts, documented the device baseline in task-hri_events.json and clarified the converter provenance in code/README.
+  - Regenerated NeuralReport for all 105 recordings. Recording files are unchanged.
 
 1.0.16	2026-12-26
-	- dataset_description.json: EthicsApprovals holds the full, unshortened passage from the companion paper.
-	- README: participant and optode counts explained; internal processing notes and a truncated verification paragraph removed; ethics quote given once.
-	- participants.json: participant_id description matches the labels used here.
-	- code/: private dataset identifiers, personal names and local file-system paths removed from script comments and text.
-	- LICENSE: official CC-BY-4.0 text.
-	- derivatives/neuralreport/: placeholder report replaced by a report computed from the recordings. No recording changed.
-	- *_nirs.json: the repeated FactsProvenance block removed; the same facts are in the README data provenance table.
+  - dataset_description.json: EthicsApprovals holds the full, unshortened passage from the companion paper.
+  - README: participant and optode counts explained; internal processing notes and a truncated verification paragraph removed; ethics quote given once.
+  - participants.json: participant_id description matches the labels used here.
+  - code/: private dataset identifiers, personal names and local file-system paths removed from script comments and text.
+  - LICENSE: official CC-BY-4.0 text.
+  - derivatives/neuralreport/: placeholder report replaced by a report computed from the recordings. No recording changed.
+  - *_nirs.json: the repeated FactsProvenance block removed; the same facts are in the README data provenance table.
 
 1.0.15	2026-12-25
-	- README: removed statements about files under sourcedata/, which are not part of this copy; licence statement updated.
-	- code/: removed local file-system paths and contact emails. No data file changed.
+  - README: removed statements about files under sourcedata/, which are not part of this copy; licence statement updated.
+  - code/: removed local file-system paths and contact emails. No data file changed.
 
 1.0.14	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
