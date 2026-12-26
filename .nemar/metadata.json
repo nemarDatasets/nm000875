@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset contains raw functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants interacting with social robots in a human-robot interaction study. It converts the public Zenodo release to BIDS-NIRS, with 105 SNIRF recordings, 36 continuous-wave channels each, and task markers for congruent and erroneous robot conditions. The study examines multi-level dynamics of brain, hormone, mind, and behavior during social human-robot interaction.",
-  "methods_description": "Recordings used an fNIR Devices 2000S Imager with COBI Studio, acquiring 18 optodes at 730 and 850 nm (36 channels) at about 10 Hz. Participants completed tasks (Island Survival, Save the Art) with animate or stationary robots across congruent (parts 1-2) and erroneous (part 3) conditions. Mark1 (keyboard) and Mark2 (robot control panel network messages) markers were converted to BIDS events.",
+  "description": "This dataset provides raw continuous-wave fNIRS light intensities and task markers from a human-robot interaction study. The study enrolled 50 male participants; a technical problem prevented recording for one person, leaving 49 participants with data. Recordings were made with an fNIR Devices 2000S Imager across 105 sessions (about 48 hours) while participants interacted with animate or stationary robots in congruent and erroneous conditions. It is a BIDS-NIRS conversion of a Zenodo release. The study examines the multilevel dynamics of brain activity, hormones, mind, and behavior in social human-robot interaction. Behavioral data, hormone measurements and questionnaires remain at Zenodo.",
+  "methods_description": "fNIRS data were recorded with an fNIR Devices 2000S Imager (36 continuous-wave channels, 18 optodes, 730 and 850 nm wavelengths) using COBI Studio at 10 Hz. Task markers came from keyboard input (Mark1) and network messages from the robot control panel (Mark2). Participants completed the Island Survival and Save the Art tasks across congruent and erroneous robot conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -98,13 +98,18 @@
       "term": "social robots"
     },
     {
+      "term": "hormones"
+    },
+    {
       "term": "trust"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "BIDS"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -159,5 +164,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1db3c0df8069298eda29335da03b4b5a5226913708725a6d2b6e395a066ec3a8"
+  "source_hash": "56a7fa307f12ded13342097e9b45159ee45e4d7d1d7a6becf95af6a87d6a7d2f"
 }
