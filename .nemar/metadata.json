@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "This dataset provides raw continuous-wave fNIRS light intensities and task markers from a human-robot interaction study. The study enrolled 50 male participants; a technical problem prevented recording for one person, leaving 49 participants with data. Recordings were made with an fNIR Devices 2000S Imager across 105 sessions (about 48 hours) while participants interacted with animate or stationary robots in congruent and erroneous conditions. It is a BIDS-NIRS conversion of a Zenodo release. The study examines the multilevel dynamics of brain activity, hormones, mind, and behavior in social human-robot interaction. Behavioral data, hormone measurements and questionnaires remain at Zenodo.",
-  "methods_description": "fNIRS data were recorded with an fNIR Devices 2000S Imager (36 continuous-wave channels, 18 optodes, 730 and 850 nm wavelengths) using COBI Studio at 10 Hz. Task markers came from keyboard input (Mark1) and network messages from the robot control panel (Mark2). Participants completed the Island Survival and Save the Art tasks across congruent and erroneous robot conditions.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants engaged in social human-robot interaction tasks, converted to BIDS-NIRS from a Zenodo release. The dataset comprises 105 SNIRF recordings (about 48 hours) from an fNIR Devices 2000S imager, with task markers for congruent and erroneous robot conditions. Behavioural, hormone and questionnaire data accompany the original release at Zenodo.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an fNIR Devices 2000S Imager (36 channels, 18 optodes, 730 and 850 nm, 10 Hz) using COBI Studio. Participants completed Island Survival and Save the Art tasks with an animate or stationary robot across congruent and erroneous conditions. Markers came from keyboard input (Mark1) and robot control panel network messages (Mark2). Channel quality was flagged by constant-value and clipping checks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,20 +95,18 @@
       "term": "human-robot interaction"
     },
     {
-      "term": "social robots"
+      "term": "social interaction"
     },
     {
       "term": "hormones"
     },
     {
-      "term": "trust"
-    },
-    {
-      "term": "BIDS"
+      "term": "prefrontal cortex"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -164,5 +162,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "56a7fa307f12ded13342097e9b45159ee45e4d7d1d7a6becf95af6a87d6a7d2f"
+  "source_hash": "36347b0cda9dc3e7c6b52f3cffbdabb77e0078877db7b897ee27b84e2cfbe0f8"
 }
