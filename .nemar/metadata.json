@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings and task markers from a human-robot interaction study in which 49 male participants interacted with social robots under congruent and erroneous behavior conditions. The BIDS-NIRS conversion contains 105 SNIRF recordings (about 48 hours) from an fNIR Devices 2000S imager with 36 continuous-wave channels at 730 and 850 nm. The associated study examines multilevel dynamics of brain, hormones, mind, and behavior in social human-robot interaction.",
-  "methods_description": "fNIRS data were recorded with an fNIR Devices 2000S Imager (COBI Studio, 18 optodes, 730 and 850 nm, 10 Hz) during human-robot interaction tasks (Island Survival and Save the Art) with animate or stationary robots. Keyboard (Mark1) and robot control panel network (Mark2) markers were recorded as events. Sessions covered congruent robot behavior (parts 1 and 2) and erroneous robot behavior (part 3).",
+  "description": "This dataset contains raw functional near-infrared spectroscopy (fNIRS) recordings from 49 male participants interacting with social robots in a human-robot interaction study. It converts the public Zenodo release to BIDS-NIRS, with 105 SNIRF recordings, 36 continuous-wave channels each, and task markers for congruent and erroneous robot conditions. The study examines multi-level dynamics of brain, hormone, mind, and behavior during social human-robot interaction.",
+  "methods_description": "Recordings used an fNIR Devices 2000S Imager with COBI Studio, acquiring 18 optodes at 730 and 850 nm (36 channels) at about 10 Hz. Participants completed tasks (Island Survival, Save the Art) with animate or stationary robots across congruent (parts 1-2) and erroneous (part 3) conditions. Mark1 (keyboard) and Mark2 (robot control panel network messages) markers were converted to BIDS events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -101,10 +101,10 @@
       "term": "trust"
     },
     {
-      "term": "hormones"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -159,5 +159,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a88ab09c08c3a7b01c8015dc76036461504b4d4a8aa5b887a7e90a85475db187"
+  "source_hash": "1db3c0df8069298eda29335da03b4b5a5226913708725a6d2b6e395a066ec3a8"
 }
