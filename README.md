@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000875-blue)](https://doi.org/10.82901/nemar.nm000875)
+
 # Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction
 
 This BIDS-NIRS conversion contains the raw fNIRS light intensities and task markers from the main human-robot interaction study. The 105 SNIRF recordings cover 49 participants in 105 recording sessions and total 48.2188 hours. The behavioural data, hormone measurements, questionnaires and separate validation study remain at Zenodo.
